@@ -1,0 +1,187 @@
+{
+  "sample_inputs": {
+    "groundwater_fresh": {
+      "description": "Fresh groundwater with low TDS",
+      "temperature": 15.0,
+      "ph": 7.2,
+      "ionic_strength_model": "davies",
+      "concentrations": {
+        "Na": 0.002,
+        "Ca": 0.001,
+        "Mg": 0.0005,
+        "K": 0.0002,
+        "Cl": 0.003,
+        "SO4": 0.001,
+        "HCO3": 0.002,
+        "NO3": 0.0001
+      }
+    },
+    "groundwater_brackish": {
+      "description": "Brackish groundwater with moderate TDS",
+      "temperature": 20.0,
+      "ph": 7.8,
+      "ionic_strength_model": "davies",
+      "concentrations": {
+        "Na": 0.01,
+        "Ca": 0.005,
+        "Mg": 0.002,
+        "K": 0.001,
+        "Cl": 0.015,
+        "SO4": 0.008,
+        "HCO3": 0.012,
+        "NO3": 0.001
+      }
+    },
+    "seawater": {
+      "description": "Seawater composition",
+      "temperature": 25.0,
+      "ph": 8.1,
+      "ionic_strength_model": "extended_debye_huckel",
+      "concentrations": {
+        "Na": 0.468,
+        "Ca": 0.0102,
+        "Mg": 0.0527,
+        "K": 0.0102,
+        "Cl": 0.546,
+        "SO4": 0.0282,
+        "HCO3": 0.0024,
+        "Br": 0.0008
+      }
+    },
+    "industrial_wastewater": {
+      "description": "Industrial wastewater with high TDS",
+      "temperature": 30.0,
+      "ph": 6.5,
+      "ionic_strength_model": "sit",
+      "concentrations": {
+        "Na": 0.05,
+        "Ca": 0.02,
+        "Mg": 0.01,
+        "K": 0.005,
+        "Cl": 0.08,
+        "SO4": 0.04,
+        "HCO3": 0.01,
+        "NO3": 0.005
+      }
+    },
+    "mineral_water": {
+      "description": "Mineral water with high calcium",
+      "temperature": 18.0,
+      "ph": 7.0,
+      "ionic_strength_model": "davies",
+      "concentrations": {
+        "Na": 0.005,
+        "Ca": 0.015,
+        "Mg": 0.008,
+        "K": 0.002,
+        "Cl": 0.008,
+        "SO4": 0.012,
+        "HCO3": 0.025,
+        "F": 0.0001
+      }
+    },
+    "acid_mine_drainage": {
+      "description": "Acid mine drainage water",
+      "temperature": 22.0,
+      "ph": 3.5,
+      "ionic_strength_model": "davies",
+      "concentrations": {
+        "Na": 0.001,
+        "Ca": 0.008,
+        "Mg": 0.005,
+        "K": 0.0005,
+        "Cl": 0.002,
+        "SO4": 0.025,
+        "Fe": 0.002,
+        "Al": 0.001
+      }
+    },
+    "geothermal_water": {
+      "description": "Geothermal water with high silica",
+      "temperature": 80.0,
+      "ph": 8.5,
+      "ionic_strength_model": "extended_debye_huckel",
+      "concentrations": {
+        "Na": 0.02,
+        "Ca": 0.005,
+        "Mg": 0.001,
+        "K": 0.008,
+        "Cl": 0.03,
+        "SO4": 0.002,
+        "HCO3": 0.015,
+        "SiO2": 0.01
+      }
+    },
+    "municipal_wastewater": {
+      "description": "Municipal wastewater effluent",
+      "temperature": 20.0,
+      "ph": 7.2,
+      "ionic_strength_model": "davies",
+      "concentrations": {
+        "Na": 0.008,
+        "Ca": 0.003,
+        "Mg": 0.002,
+        "K": 0.001,
+        "Cl": 0.012,
+        "SO4": 0.005,
+        "HCO3": 0.008,
+        "NH4": 0.002
+      }
+    },
+    "laboratory_standard": {
+      "description": "Laboratory standard solution",
+      "temperature": 25.0,
+      "ph": 7.0,
+      "ionic_strength_model": "davies",
+      "concentrations": {
+        "Na": 0.01,
+        "Ca": 0.01,
+        "Mg": 0.01,
+        "K": 0.01,
+        "Cl": 0.03,
+        "SO4": 0.01,
+        "HCO3": 0.01,
+        "NO3": 0.01
+      }
+    },
+    "ultra_pure_water": {
+      "description": "Ultra-pure water (deionized)",
+      "temperature": 25.0,
+      "ph": 7.0,
+      "ionic_strength_model": "davies",
+      "concentrations": {
+        "Na": 0.000001,
+        "Ca": 0.000001,
+        "Mg": 0.000001,
+        "K": 0.000001,
+        "Cl": 0.000001,
+        "SO4": 0.000001,
+        "HCO3": 0.000001,
+        "NO3": 0.000001
+      }
+    }
+  },
+  "metadata": {
+    "units": {
+      "concentrations": "mol/L",
+      "temperature": "Celsius",
+      "ph": "pH units"
+    },
+    "ionic_strength_models": {
+      "davies": "Davies equation - good for I < 0.5",
+      "extended_debye_huckel": "Extended Debye-Hückel - good for I < 0.1",
+      "sit": "Specific Ion Interaction Theory - good for high I"
+    },
+    "usage_notes": {
+      "temperature_range": "0-100°C",
+      "ph_range": "0-14",
+      "concentration_range": "1e-9 to 10 mol/L",
+      "recommended_models": {
+        "fresh_water": "davies",
+        "brackish_water": "davies",
+        "seawater": "extended_debye_huckel",
+        "brine": "sit"
+      }
+    }
+  }
+}

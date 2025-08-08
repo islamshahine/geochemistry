@@ -553,3 +553,317 @@ class WeakAcidPlottingTab(QWidget):
         self.engine = None
         self.clear_plot()
         self.status_label.setText("Ready to plot") 
+        
+        # Add text label
+        self.ax.text(ph_value + 0.1, 0.9, f'pH = {ph_value}', 
+                    rotation=90, verticalalignment='top', color='red')
+        
+        # Calculate and display intersection data
+        self.calculate_intersections(ph_value)
+        
+        # Refresh canvas
+        self.canvas.draw()
+        
+        self.status_label.setText(f"Added pH line at {ph_value} and calculated intersections")
+    
+    def calculate_intersections(self, ph_value):
+        """Calculate mole fractions at the specified pH for all plotted acids."""
+        # Clear previous intersection data
+        self.intersection_table.setRowCount(0)
+        
+        # Get selected acids
+        selected_acids = []
+        for i in range(self.acid_list.count()):
+            item = self.acid_list.item(i)
+            if item.checkState() == Qt.Checked:
+                selected_acids.append(item.text())
+        
+        if not selected_acids:
+            return
+        
+        # Calculate intersections for each acid
+        row = 0
+        for acid_name in selected_acids:
+            # Load pKa database
+            try:
+                import json
+                import os
+                
+                current_dir = os.path.dirname(os.path.abspath(__file__))
+                pka_file = os.path.join(current_dir, '..', '..', 'databases', 'pKas.json')
+                
+                with open(pka_file, 'r') as f:
+                    pka_database = json.load(f)
+            except Exception as e:
+                print(f"Error loading pKa database: {e}")
+                continue
+            
+            if acid_name not in pka_database:
+                continue
+            
+            acid_data = pka_database[acid_name]
+            species_mw = acid_data.get('species_mw', {})
+            species = list(species_mw.keys())
+            
+            # Extract pKa values
+            pka_values = []
+            i = 1
+            while f'pKa{i}' in acid_data:
+                pka_values.append(acid_data[f'pKa{i}'])
+                i += 1
+            
+            if not pka_values and 'pKa' in acid_data:
+                pka_values = [acid_data['pKa']]
+            
+            if not pka_values:
+                continue
+            
+            # Calculate alpha fractions at this pH
+            H = 10**(-ph_value)
+            
+            if pka_values[0] < -1:  # Strong acid case
+                if len(pka_values) >= 2:
+                    pKa2 = pka_values[1]
+                    Ka2 = 10**(-pKa2)
+                    denominator = H + Ka2
+                    alpha1 = Ka2 / denominator
+                    alpha2 = H / denominator
+                    alpha0 = 0.0
+                    
+                    # Add to table
+                    if len(species) >= 3:
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species[0]))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha0:.4f}"))
+                        row += 1
+                        
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species[1]))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha1:.4f}"))
+                        row += 1
+                        
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species[2]))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha2:.4f}"))
+                        row += 1
+            else:  # Weak acid case
+                # Calculate denominator
+                denominator_terms = []
+                denominator_terms.append(H**len(pka_values))
+                
+                for i in range(1, len(pka_values) + 1):
+                    product_k = 1.0
+                    for j in range(i):
+                        product_k *= 10**(-pka_values[j])
+                    term = product_k * (H**(len(pka_values) - i))
+                    denominator_terms.append(term)
+                
+                denominator = sum(denominator_terms)
+                
+                # Calculate alpha fractions
+                alpha_fractions = []
+                alpha_fractions.append((H**len(pka_values)) / denominator)
+                
+                for i in range(1, len(pka_values) + 1):
+                    product_k = 1.0
+                    for j in range(i):
+                        product_k *= 10**(-pka_values[j])
+                    alpha_frac = (product_k * (H**(len(pka_values) - i))) / denominator
+                    alpha_fractions.append(alpha_frac)
+                
+                # Add to table
+                for i, species_name in enumerate(species):
+                    if i < len(alpha_fractions):
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species_name))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha_fractions[i]:.4f}"))
+                        row += 1
+    
+    def clear_plot(self):
+        """Clear the current plot."""
+        self.ax.clear()
+        self.ax.set_xlabel('pH')
+        self.ax.set_ylabel('Alpha Fraction')
+        self.ax.set_title('Weak Acid Speciation vs pH')
+        self.ax.grid(True, alpha=0.3)
+        self.ax.set_ylim(0, 1)
+        
+        # Clear intersection table
+        self.intersection_table.setRowCount(0)
+        
+        # Refresh canvas
+        self.canvas.draw()
+        
+        self.status_label.setText("Plot cleared")
+    
+    def clear_results(self):
+        """Clear all results from the tab."""
+        self.current_results = None
+        self.engine = None
+        self.clear_plot()
+        self.status_label.setText("Ready to plot") 
+        
+        # Add text label
+        self.ax.text(ph_value + 0.1, 0.9, f'pH = {ph_value}', 
+                    rotation=90, verticalalignment='top', color='red')
+        
+        # Calculate and display intersection data
+        self.calculate_intersections(ph_value)
+        
+        # Refresh canvas
+        self.canvas.draw()
+        
+        self.status_label.setText(f"Added pH line at {ph_value} and calculated intersections")
+    
+    def calculate_intersections(self, ph_value):
+        """Calculate mole fractions at the specified pH for all plotted acids."""
+        # Clear previous intersection data
+        self.intersection_table.setRowCount(0)
+        
+        # Get selected acids
+        selected_acids = []
+        for i in range(self.acid_list.count()):
+            item = self.acid_list.item(i)
+            if item.checkState() == Qt.Checked:
+                selected_acids.append(item.text())
+        
+        if not selected_acids:
+            return
+        
+        # Calculate intersections for each acid
+        row = 0
+        for acid_name in selected_acids:
+            # Load pKa database
+            try:
+                import json
+                import os
+                
+                current_dir = os.path.dirname(os.path.abspath(__file__))
+                pka_file = os.path.join(current_dir, '..', '..', 'databases', 'pKas.json')
+                
+                with open(pka_file, 'r') as f:
+                    pka_database = json.load(f)
+            except Exception as e:
+                print(f"Error loading pKa database: {e}")
+                continue
+            
+            if acid_name not in pka_database:
+                continue
+            
+            acid_data = pka_database[acid_name]
+            species_mw = acid_data.get('species_mw', {})
+            species = list(species_mw.keys())
+            
+            # Extract pKa values
+            pka_values = []
+            i = 1
+            while f'pKa{i}' in acid_data:
+                pka_values.append(acid_data[f'pKa{i}'])
+                i += 1
+            
+            if not pka_values and 'pKa' in acid_data:
+                pka_values = [acid_data['pKa']]
+            
+            if not pka_values:
+                continue
+            
+            # Calculate alpha fractions at this pH
+            H = 10**(-ph_value)
+            
+            if pka_values[0] < -1:  # Strong acid case
+                if len(pka_values) >= 2:
+                    pKa2 = pka_values[1]
+                    Ka2 = 10**(-pKa2)
+                    denominator = H + Ka2
+                    alpha1 = Ka2 / denominator
+                    alpha2 = H / denominator
+                    alpha0 = 0.0
+                    
+                    # Add to table
+                    if len(species) >= 3:
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species[0]))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha0:.4f}"))
+                        row += 1
+                        
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species[1]))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha1:.4f}"))
+                        row += 1
+                        
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species[2]))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha2:.4f}"))
+                        row += 1
+            else:  # Weak acid case
+                # Calculate denominator
+                denominator_terms = []
+                denominator_terms.append(H**len(pka_values))
+                
+                for i in range(1, len(pka_values) + 1):
+                    product_k = 1.0
+                    for j in range(i):
+                        product_k *= 10**(-pka_values[j])
+                    term = product_k * (H**(len(pka_values) - i))
+                    denominator_terms.append(term)
+                
+                denominator = sum(denominator_terms)
+                
+                # Calculate alpha fractions
+                alpha_fractions = []
+                alpha_fractions.append((H**len(pka_values)) / denominator)
+                
+                for i in range(1, len(pka_values) + 1):
+                    product_k = 1.0
+                    for j in range(i):
+                        product_k *= 10**(-pka_values[j])
+                    alpha_frac = (product_k * (H**(len(pka_values) - i))) / denominator
+                    alpha_fractions.append(alpha_frac)
+                
+                # Add to table
+                for i, species_name in enumerate(species):
+                    if i < len(alpha_fractions):
+                        self.intersection_table.insertRow(row)
+                        self.intersection_table.setItem(row, 0, QTableWidgetItem(f"{ph_value:.2f}"))
+                        self.intersection_table.setItem(row, 1, QTableWidgetItem(acid_name))
+                        self.intersection_table.setItem(row, 2, QTableWidgetItem(species_name))
+                        self.intersection_table.setItem(row, 3, QTableWidgetItem(f"{alpha_fractions[i]:.4f}"))
+                        row += 1
+    
+    def clear_plot(self):
+        """Clear the current plot."""
+        self.ax.clear()
+        self.ax.set_xlabel('pH')
+        self.ax.set_ylabel('Alpha Fraction')
+        self.ax.set_title('Weak Acid Speciation vs pH')
+        self.ax.grid(True, alpha=0.3)
+        self.ax.set_ylim(0, 1)
+        
+        # Clear intersection table
+        self.intersection_table.setRowCount(0)
+        
+        # Refresh canvas
+        self.canvas.draw()
+        
+        self.status_label.setText("Plot cleared")
+    
+    def clear_results(self):
+        """Clear all results from the tab."""
+        self.current_results = None
+        self.engine = None
+        self.clear_plot()
+        self.status_label.setText("Ready to plot") 

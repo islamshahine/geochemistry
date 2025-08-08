@@ -476,3 +476,15 @@ VALIDATION_MESSAGES = {
     'charge_balance_error': 'Charge balance error is too high (>10%)'
 } 
  
+    'ph_out_of_range': 'pH must be between 0 and 14',
+    'concentration_negative': 'Concentration cannot be negative',
+    'concentration_too_high': 'Concentration is too high (>1000 mg/L)',
+    'charge_balance_error': 'Charge balance error is too high (>10%)'
+} 
+ 
+    'ph_out_of_range': 'pH must be between 0 and 14',
+    'concentration_negative': 'Concentration cannot be negative',
+    'concentration_too_high': 'Concentration is too high (>1000 mg/L)',
+    'charge_balance_error': 'Charge balance error is too high (>10%)'
+} 
+ 

@@ -210,3 +210,81 @@
     }
   }
 }
+    "pKa1": -3.0,
+    "pKa2": 1.99,
+    "delta_h1": 0.0,
+    "delta_h2": 0.0,
+    "molar_mass": 98.079,
+    "species_mw": {
+      "H2SO4": 98.079,
+      "HSO4-": 97.071,
+      "SO4--": 96.063
+    }
+  },
+  "HOCl": {
+    "pKa": 7.53,
+    "delta_h": 0.0,
+    "molar_mass": 52.460,
+    "species_mw": {
+      "HOCl": 52.460,
+      "OCl-": 51.452
+    }
+  },
+  "H4EDTA": {
+    "pKa1": 2.0,
+    "pKa2": 2.67,
+    "pKa3": 6.16,
+    "pKa4": 10.26,
+    "delta_h1": 0.0,
+    "delta_h2": 0.0,
+    "delta_h3": 0.0,
+    "delta_h4": 0.0,
+    "molar_mass": 292.244,
+    "species_mw": {
+      "H4EDTA": 292.244,
+      "H3EDTA-": 291.236,
+      "H2EDTA--": 290.228,
+      "HEDTA---": 289.220,
+      "EDTA----": 288.212
+    }
+  }
+}
+    "pKa1": -3.0,
+    "pKa2": 1.99,
+    "delta_h1": 0.0,
+    "delta_h2": 0.0,
+    "molar_mass": 98.079,
+    "species_mw": {
+      "H2SO4": 98.079,
+      "HSO4-": 97.071,
+      "SO4--": 96.063
+    }
+  },
+  "HOCl": {
+    "pKa": 7.53,
+    "delta_h": 0.0,
+    "molar_mass": 52.460,
+    "species_mw": {
+      "HOCl": 52.460,
+      "OCl-": 51.452
+    }
+  },
+  "H4EDTA": {
+    "pKa1": 2.0,
+    "pKa2": 2.67,
+    "pKa3": 6.16,
+    "pKa4": 10.26,
+    "delta_h1": 0.0,
+    "delta_h2": 0.0,
+    "delta_h3": 0.0,
+    "delta_h4": 0.0,
+    "molar_mass": 292.244,
+    "species_mw": {
+      "H4EDTA": 292.244,
+      "H3EDTA-": 291.236,
+      "H2EDTA--": 290.228,
+      "HEDTA---": 289.220,
+      "EDTA----": 288.212
+    }
+  }
+}

@@ -518,3 +518,217 @@ class ChargeBalanceWidget(QWidget):
         normalized = ion_name.replace('total ', '').replace('Total ', '')
         normalized = normalized.replace('[', '').replace(']', '')
         return normalized 
+        # Calculate the adjustment amount (absolute value of charge balance)
+        adjustment_amount = abs(charge_balance)
+        
+        # Find the target species in ion_widgets
+        target_species = None
+        
+        # First try exact match
+        if species in self.ion_widgets:
+            target_species = species
+            print(f"Found exact match: {target_species}")  # Debug
+        else:
+            # Try normalized match
+            for ion_name in self.ion_widgets.keys():
+                if self._normalize_ion_name(ion_name) == self._normalize_ion_name(species):
+                    target_species = ion_name
+                    print(f"Found normalized match: {target_species}")  # Debug
+                    break
+        
+        if not target_species:
+            print(f"Species {species} not found in ion widgets")  # Debug
+            return  # Species not found
+        
+        # Get current value of the target species
+        current_mol_l = self.ion_widgets[target_species].get_mol_l_value()
+        current_meq_l = self._convert_to_meq_l(current_mol_l, target_species)
+        
+        print(f"Current {target_species}: {current_mol_l} mol/L = {current_meq_l} meq/L")  # Debug
+        
+        # Calculate new meq/L value
+        if charge_balance < 0:  # Anions > Cations, need to add cations
+            if self._get_ion_charge(target_species) > 0:  # Target is cation
+                new_meq_l = current_meq_l + adjustment_amount
+                print(f"Adding {adjustment_amount} meq/L to cation {target_species}")  # Debug
+            else:  # Target is anion, shouldn't happen for cation adjustment
+                print(f"Target {target_species} is anion but trying to add cation")  # Debug
+                return
+        else:  # Cations > Anions, need to add anions
+            if self._get_ion_charge(target_species) < 0:  # Target is anion
+                new_meq_l = current_meq_l + adjustment_amount
+                print(f"Adding {adjustment_amount} meq/L to anion {target_species}")  # Debug
+            else:  # Target is cation, shouldn't happen for anion adjustment
+                print(f"Target {target_species} is cation but trying to add anion")  # Debug
+                return
+        
+        # Convert new meq/L to mol/L
+        new_mol_l = self._convert_meq_l_to_mol_l(new_meq_l, target_species)
+        
+        print(f"New {target_species}: {new_mol_l} mol/L = {new_meq_l} meq/L")  # Debug
+        
+        # Update the ion widget with new value
+        self.ion_widgets[target_species].set_mol_l_value(new_mol_l)
+        
+        # Recalculate charge balance
+        self.calculate_charge_balance()
+        
+        # Emit signal for GUI update
+        self.charge_adjusted.emit(target_species, new_mol_l)
+        
+        print(f"Charge adjustment completed for {target_species}")  # Debug
+    
+    def _convert_to_meq_l(self, mol_l_value, ion_name):
+        """Convert mol/L to meq/L for a given ion."""
+        charge = self._get_ion_charge(ion_name)
+        return mol_l_value * abs(charge) * 1000  # Convert to meq/L
+    
+    def _convert_meq_l_to_mol_l(self, meq_l_value, ion_name):
+        """Convert meq/L to mol/L for a given ion."""
+        charge = self._get_ion_charge(ion_name)
+        return meq_l_value / (abs(charge) * 1000)  # Convert to mol/L
+    
+    def _get_ion_charge(self, ion_name):
+        """Get the charge of an ion."""
+        # Define ion charges
+        ion_charges = {
+            # Cations
+            'Na+': 1, 'Na': 1, 'K+': 1, 'K': 1, 'Ca++': 2, 'Ca': 2, 'Ca+++': 3,
+            'Mg++': 2, 'Mg': 2, 'Sr++': 2, 'Sr': 2, 'total [NH4]': 1, 'NH4+': 1,
+            'Fe++': 2, 'Fe+++': 3, 'Al+++': 3, 'Co': 2, 'Cd': 2, 'Mn': 2, 'Ni': 2,
+            # Anions
+            'Cl-': -1, 'Cl': -1, 'Br-': -1, 'Br': -1, 'NO3-': -1, 'NO3': -1,
+            'total [HCO3]': -1, 'HCO3-': -1, 'Total [SO4]': -2, 'SO4--': -2,
+            'total[PO4]': -3, 'PO4---': -3, 'total [S--]': -2, 'S--': -2,
+            'total[CN]': -1, 'CN-': -1, 'Total[SO3]': -2, 'SO3--': -2,
+            'Total[F]': -1, 'F-': -1, 'total[Si]': -4, 'Si----': -4,
+            'Total[B]': -3, 'B---': -3, 'Total[ClO]': -1, 'ClO-': -1,
+            'Total[AsO4]': -5, 'AsO4-----': -5, 'Total[NO2]': -1, 'NO2-': -1,
+            'MnO4': -1, 'MnO4-': -1
+        }
+        
+        # Try exact match first
+        if ion_name in ion_charges:
+            return ion_charges[ion_name]
+        
+        # Try normalized name
+        normalized_name = self._normalize_ion_name(ion_name)
+        if normalized_name in ion_charges:
+            return ion_charges[normalized_name]
+        
+        # Default to 0 if not found
+        return 0
+    
+    def _normalize_ion_name(self, ion_name):
+        """Normalize ion name for comparison."""
+        # Remove common prefixes/suffixes and normalize
+        normalized = ion_name.replace('total ', '').replace('Total ', '')
+        normalized = normalized.replace('[', '').replace(']', '')
+        return normalized 
+        # Calculate the adjustment amount (absolute value of charge balance)
+        adjustment_amount = abs(charge_balance)
+        
+        # Find the target species in ion_widgets
+        target_species = None
+        
+        # First try exact match
+        if species in self.ion_widgets:
+            target_species = species
+            print(f"Found exact match: {target_species}")  # Debug
+        else:
+            # Try normalized match
+            for ion_name in self.ion_widgets.keys():
+                if self._normalize_ion_name(ion_name) == self._normalize_ion_name(species):
+                    target_species = ion_name
+                    print(f"Found normalized match: {target_species}")  # Debug
+                    break
+        
+        if not target_species:
+            print(f"Species {species} not found in ion widgets")  # Debug
+            return  # Species not found
+        
+        # Get current value of the target species
+        current_mol_l = self.ion_widgets[target_species].get_mol_l_value()
+        current_meq_l = self._convert_to_meq_l(current_mol_l, target_species)
+        
+        print(f"Current {target_species}: {current_mol_l} mol/L = {current_meq_l} meq/L")  # Debug
+        
+        # Calculate new meq/L value
+        if charge_balance < 0:  # Anions > Cations, need to add cations
+            if self._get_ion_charge(target_species) > 0:  # Target is cation
+                new_meq_l = current_meq_l + adjustment_amount
+                print(f"Adding {adjustment_amount} meq/L to cation {target_species}")  # Debug
+            else:  # Target is anion, shouldn't happen for cation adjustment
+                print(f"Target {target_species} is anion but trying to add cation")  # Debug
+                return
+        else:  # Cations > Anions, need to add anions
+            if self._get_ion_charge(target_species) < 0:  # Target is anion
+                new_meq_l = current_meq_l + adjustment_amount
+                print(f"Adding {adjustment_amount} meq/L to anion {target_species}")  # Debug
+            else:  # Target is cation, shouldn't happen for anion adjustment
+                print(f"Target {target_species} is cation but trying to add anion")  # Debug
+                return
+        
+        # Convert new meq/L to mol/L
+        new_mol_l = self._convert_meq_l_to_mol_l(new_meq_l, target_species)
+        
+        print(f"New {target_species}: {new_mol_l} mol/L = {new_meq_l} meq/L")  # Debug
+        
+        # Update the ion widget with new value
+        self.ion_widgets[target_species].set_mol_l_value(new_mol_l)
+        
+        # Recalculate charge balance
+        self.calculate_charge_balance()
+        
+        # Emit signal for GUI update
+        self.charge_adjusted.emit(target_species, new_mol_l)
+        
+        print(f"Charge adjustment completed for {target_species}")  # Debug
+    
+    def _convert_to_meq_l(self, mol_l_value, ion_name):
+        """Convert mol/L to meq/L for a given ion."""
+        charge = self._get_ion_charge(ion_name)
+        return mol_l_value * abs(charge) * 1000  # Convert to meq/L
+    
+    def _convert_meq_l_to_mol_l(self, meq_l_value, ion_name):
+        """Convert meq/L to mol/L for a given ion."""
+        charge = self._get_ion_charge(ion_name)
+        return meq_l_value / (abs(charge) * 1000)  # Convert to mol/L
+    
+    def _get_ion_charge(self, ion_name):
+        """Get the charge of an ion."""
+        # Define ion charges
+        ion_charges = {
+            # Cations
+            'Na+': 1, 'Na': 1, 'K+': 1, 'K': 1, 'Ca++': 2, 'Ca': 2, 'Ca+++': 3,
+            'Mg++': 2, 'Mg': 2, 'Sr++': 2, 'Sr': 2, 'total [NH4]': 1, 'NH4+': 1,
+            'Fe++': 2, 'Fe+++': 3, 'Al+++': 3, 'Co': 2, 'Cd': 2, 'Mn': 2, 'Ni': 2,
+            # Anions
+            'Cl-': -1, 'Cl': -1, 'Br-': -1, 'Br': -1, 'NO3-': -1, 'NO3': -1,
+            'total [HCO3]': -1, 'HCO3-': -1, 'Total [SO4]': -2, 'SO4--': -2,
+            'total[PO4]': -3, 'PO4---': -3, 'total [S--]': -2, 'S--': -2,
+            'total[CN]': -1, 'CN-': -1, 'Total[SO3]': -2, 'SO3--': -2,
+            'Total[F]': -1, 'F-': -1, 'total[Si]': -4, 'Si----': -4,
+            'Total[B]': -3, 'B---': -3, 'Total[ClO]': -1, 'ClO-': -1,
+            'Total[AsO4]': -5, 'AsO4-----': -5, 'Total[NO2]': -1, 'NO2-': -1,
+            'MnO4': -1, 'MnO4-': -1
+        }
+        
+        # Try exact match first
+        if ion_name in ion_charges:
+            return ion_charges[ion_name]
+        
+        # Try normalized name
+        normalized_name = self._normalize_ion_name(ion_name)
+        if normalized_name in ion_charges:
+            return ion_charges[normalized_name]
+        
+        # Default to 0 if not found
+        return 0
+    
+    def _normalize_ion_name(self, ion_name):
+        """Normalize ion name for comparison."""
+        # Remove common prefixes/suffixes and normalize
+        normalized = ion_name.replace('total ', '').replace('Total ', '')
+        normalized = normalized.replace('[', '').replace(']', '')
+        return normalized 

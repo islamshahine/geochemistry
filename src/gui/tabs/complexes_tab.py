@@ -931,3 +931,265 @@ class ComplexesTab(QWidget):
 
 
 
+
+            
+            # Concentration
+            conc_item = QTableWidgetItem(f"{data['concentration']:.2e}")
+            conc_item.setData(Qt.UserRole, data['concentration'])
+            self.complexes_table.setItem(row, 1, conc_item)
+            
+            # Molality
+            mol_item = QTableWidgetItem(f"{data['molality']:.2e}")
+            mol_item.setData(Qt.UserRole, data['molality'])
+            self.complexes_table.setItem(row, 2, mol_item)
+            
+            # Activity coefficient
+            gamma_item = QTableWidgetItem(f"{data['activity_coefficient']:.4f}")
+            gamma_item.setData(Qt.UserRole, data['activity_coefficient'])
+            self.complexes_table.setItem(row, 3, gamma_item)
+            
+            # Activity
+            activity_item = QTableWidgetItem(f"{data['activity']:.2e}")
+            activity_item.setData(Qt.UserRole, data['activity'])
+            self.complexes_table.setItem(row, 4, activity_item)
+            
+            # Percentage
+            pct_item = QTableWidgetItem(f"{data['percentage']:.2f}")
+            pct_item.setData(Qt.UserRole, data['percentage'])
+            self.complexes_table.setItem(row, 5, pct_item)
+            
+            # Type
+            self.complexes_table.setItem(row, 6, QTableWidgetItem(data['type']))
+            
+            # Cation
+            self.complexes_table.setItem(row, 7, QTableWidgetItem(data['cation']))
+            
+    def apply_current_filter(self, data_list):
+        """Apply the current filter to the data."""
+        filter_text = self.filter_combo.currentText()
+        
+        if filter_text == 'All Complexes':
+            return data_list
+        elif filter_text == 'By Cation':
+            # Group by cation and organize: Free ions first, then hydroxides, then other complexes
+            grouped = {}
+            for complex_name, data in data_list:
+                cation = data['cation']
+                if cation not in grouped:
+                    grouped[cation] = {'free': [], 'hydroxide': [], 'other': []}
+                
+                if data.get('is_free_ion', False):
+                    grouped[cation]['free'].append((complex_name, data))
+                elif data.get('is_hydroxide', False):
+                    grouped[cation]['hydroxide'].append((complex_name, data))
+                else:
+                    grouped[cation]['other'].append((complex_name, data))
+            
+            # Return organized by cation: free ions first, then hydroxides, then others
+            result = []
+            for cation in sorted(grouped.keys()):
+                # Sort each group by concentration (highest first)
+                grouped[cation]['free'].sort(key=lambda x: x[1]['concentration'], reverse=True)
+                grouped[cation]['hydroxide'].sort(key=lambda x: x[1]['concentration'], reverse=True)
+                grouped[cation]['other'].sort(key=lambda x: x[1]['concentration'], reverse=True)
+                
+                # Add in order: free ions, hydroxides, other complexes
+                result.extend(grouped[cation]['free'])
+                result.extend(grouped[cation]['hydroxide'])
+                result.extend(grouped[cation]['other'])
+            
+            return result
+        elif filter_text == 'Free Ions Only':
+            return [(name, data) for name, data in data_list 
+                   if data.get('is_free_ion', False)]
+        elif filter_text == 'Complexes Only':
+            return [(name, data) for name, data in data_list 
+                   if not data.get('is_free_ion', False)]
+        elif filter_text == 'Hydroxides Only':
+            return [(name, data) for name, data in data_list 
+                   if data.get('is_hydroxide', False)]
+        elif filter_text == 'Charged Only':
+            return [(name, data) for name, data in data_list 
+                   if data['activity_coefficient'] != 1.0]
+        elif filter_text == 'Neutral Only':
+            return [(name, data) for name, data in data_list 
+                   if data['activity_coefficient'] == 1.0]
+        else:
+            return data_list
+            
+    def apply_current_sort(self, data_list):
+        """Apply the current sort to the data."""
+        sort_text = self.sort_combo.currentText()
+        
+        if sort_text == 'By Cation':
+            # Sort by cation first, then by concentration within each cation
+            return sorted(data_list, key=lambda x: (x[1]['cation'], -x[1]['concentration']))
+        elif sort_text == 'Concentration':
+            return sorted(data_list, key=lambda x: x[1]['concentration'], reverse=True)
+        elif sort_text == 'Name':
+            return sorted(data_list, key=lambda x: x[0])
+        elif sort_text == 'Activity':
+            return sorted(data_list, key=lambda x: x[1]['activity'], reverse=True)
+        elif sort_text == 'Percentage':
+            return sorted(data_list, key=lambda x: x[1]['percentage'], reverse=True)
+        elif sort_text == 'Type':
+            return sorted(data_list, key=lambda x: x[1]['type'])
+        else:
+            return data_list
+            
+    def apply_filter(self):
+        """Apply the selected filter."""
+        # This will be called when filter changes
+        # The actual filtering is done in update_results
+        pass
+        
+    def apply_sort(self):
+        """Apply the selected sort."""
+        # This will be called when sort changes
+        # The actual sorting is done in update_results
+        pass
+        
+    def export_data(self):
+        """Export complexes data to CSV."""
+        # TODO: Implement CSV export
+        QMessageBox.information(self, "Export", "Export functionality will be implemented soon.")
+        
+    def clear_results(self):
+        """Clear the complexes table."""
+        self.complexes_table.setRowCount(0) 
+
+
+
+
+
+
+            
+            # Concentration
+            conc_item = QTableWidgetItem(f"{data['concentration']:.2e}")
+            conc_item.setData(Qt.UserRole, data['concentration'])
+            self.complexes_table.setItem(row, 1, conc_item)
+            
+            # Molality
+            mol_item = QTableWidgetItem(f"{data['molality']:.2e}")
+            mol_item.setData(Qt.UserRole, data['molality'])
+            self.complexes_table.setItem(row, 2, mol_item)
+            
+            # Activity coefficient
+            gamma_item = QTableWidgetItem(f"{data['activity_coefficient']:.4f}")
+            gamma_item.setData(Qt.UserRole, data['activity_coefficient'])
+            self.complexes_table.setItem(row, 3, gamma_item)
+            
+            # Activity
+            activity_item = QTableWidgetItem(f"{data['activity']:.2e}")
+            activity_item.setData(Qt.UserRole, data['activity'])
+            self.complexes_table.setItem(row, 4, activity_item)
+            
+            # Percentage
+            pct_item = QTableWidgetItem(f"{data['percentage']:.2f}")
+            pct_item.setData(Qt.UserRole, data['percentage'])
+            self.complexes_table.setItem(row, 5, pct_item)
+            
+            # Type
+            self.complexes_table.setItem(row, 6, QTableWidgetItem(data['type']))
+            
+            # Cation
+            self.complexes_table.setItem(row, 7, QTableWidgetItem(data['cation']))
+            
+    def apply_current_filter(self, data_list):
+        """Apply the current filter to the data."""
+        filter_text = self.filter_combo.currentText()
+        
+        if filter_text == 'All Complexes':
+            return data_list
+        elif filter_text == 'By Cation':
+            # Group by cation and organize: Free ions first, then hydroxides, then other complexes
+            grouped = {}
+            for complex_name, data in data_list:
+                cation = data['cation']
+                if cation not in grouped:
+                    grouped[cation] = {'free': [], 'hydroxide': [], 'other': []}
+                
+                if data.get('is_free_ion', False):
+                    grouped[cation]['free'].append((complex_name, data))
+                elif data.get('is_hydroxide', False):
+                    grouped[cation]['hydroxide'].append((complex_name, data))
+                else:
+                    grouped[cation]['other'].append((complex_name, data))
+            
+            # Return organized by cation: free ions first, then hydroxides, then others
+            result = []
+            for cation in sorted(grouped.keys()):
+                # Sort each group by concentration (highest first)
+                grouped[cation]['free'].sort(key=lambda x: x[1]['concentration'], reverse=True)
+                grouped[cation]['hydroxide'].sort(key=lambda x: x[1]['concentration'], reverse=True)
+                grouped[cation]['other'].sort(key=lambda x: x[1]['concentration'], reverse=True)
+                
+                # Add in order: free ions, hydroxides, other complexes
+                result.extend(grouped[cation]['free'])
+                result.extend(grouped[cation]['hydroxide'])
+                result.extend(grouped[cation]['other'])
+            
+            return result
+        elif filter_text == 'Free Ions Only':
+            return [(name, data) for name, data in data_list 
+                   if data.get('is_free_ion', False)]
+        elif filter_text == 'Complexes Only':
+            return [(name, data) for name, data in data_list 
+                   if not data.get('is_free_ion', False)]
+        elif filter_text == 'Hydroxides Only':
+            return [(name, data) for name, data in data_list 
+                   if data.get('is_hydroxide', False)]
+        elif filter_text == 'Charged Only':
+            return [(name, data) for name, data in data_list 
+                   if data['activity_coefficient'] != 1.0]
+        elif filter_text == 'Neutral Only':
+            return [(name, data) for name, data in data_list 
+                   if data['activity_coefficient'] == 1.0]
+        else:
+            return data_list
+            
+    def apply_current_sort(self, data_list):
+        """Apply the current sort to the data."""
+        sort_text = self.sort_combo.currentText()
+        
+        if sort_text == 'By Cation':
+            # Sort by cation first, then by concentration within each cation
+            return sorted(data_list, key=lambda x: (x[1]['cation'], -x[1]['concentration']))
+        elif sort_text == 'Concentration':
+            return sorted(data_list, key=lambda x: x[1]['concentration'], reverse=True)
+        elif sort_text == 'Name':
+            return sorted(data_list, key=lambda x: x[0])
+        elif sort_text == 'Activity':
+            return sorted(data_list, key=lambda x: x[1]['activity'], reverse=True)
+        elif sort_text == 'Percentage':
+            return sorted(data_list, key=lambda x: x[1]['percentage'], reverse=True)
+        elif sort_text == 'Type':
+            return sorted(data_list, key=lambda x: x[1]['type'])
+        else:
+            return data_list
+            
+    def apply_filter(self):
+        """Apply the selected filter."""
+        # This will be called when filter changes
+        # The actual filtering is done in update_results
+        pass
+        
+    def apply_sort(self):
+        """Apply the selected sort."""
+        # This will be called when sort changes
+        # The actual sorting is done in update_results
+        pass
+        
+    def export_data(self):
+        """Export complexes data to CSV."""
+        # TODO: Implement CSV export
+        QMessageBox.information(self, "Export", "Export functionality will be implemented soon.")
+        
+    def clear_results(self):
+        """Clear the complexes table."""
+        self.complexes_table.setRowCount(0) 
+
+
+
+
+

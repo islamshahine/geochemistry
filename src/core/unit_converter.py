@@ -429,3 +429,43 @@ def calculate_ionic_strength(concentrations: Dict[str, float], units: str = 'mol
     """
     return get_unit_converter().calculate_ionic_strength(concentrations, units) 
  
+        anions: Anion concentrations in meq/L
+        
+    Returns:
+        Tuple of (charge_balance, error_percentage)
+    """
+    return get_unit_converter().calculate_charge_balance(cations, anions)
+
+def calculate_ionic_strength(concentrations: Dict[str, float], units: str = 'mol/L') -> float:
+    """
+    Convenience function to calculate ionic strength.
+    
+    Args:
+        concentrations: Species concentrations
+        units: Units of concentration
+        
+    Returns:
+        Ionic strength in mol/L
+    """
+    return get_unit_converter().calculate_ionic_strength(concentrations, units) 
+ 
+        anions: Anion concentrations in meq/L
+        
+    Returns:
+        Tuple of (charge_balance, error_percentage)
+    """
+    return get_unit_converter().calculate_charge_balance(cations, anions)
+
+def calculate_ionic_strength(concentrations: Dict[str, float], units: str = 'mol/L') -> float:
+    """
+    Convenience function to calculate ionic strength.
+    
+    Args:
+        concentrations: Species concentrations
+        units: Units of concentration
+        
+    Returns:
+        Ionic strength in mol/L
+    """
+    return get_unit_converter().calculate_ionic_strength(concentrations, units) 
+ 

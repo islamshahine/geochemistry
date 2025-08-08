@@ -455,3 +455,133 @@ class PrecipitationTab(QWidget):
 
 
  
+            for mineral, si in sorted(undersaturated_minerals, key=lambda x: x[1])[:5]:
+                lines.append(f"  {mineral}: SI = {si:.3f}")
+            
+        self.summary_text.setPlainText("\n".join(lines))
+        
+    def apply_current_filter(self, data_list):
+        """Apply the current filter to the data."""
+        filter_text = self.filter_combo.currentText()
+        
+        if filter_text == 'All Minerals':
+            return data_list
+        elif filter_text == 'Precipitating Only':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Precipitating']
+        elif filter_text == 'Saturated Only':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Saturated']
+        elif filter_text == 'Near Saturation':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Near Saturation']
+        elif filter_text == 'Undersaturated Only':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Undersaturated']
+        else:
+            return data_list
+            
+    def apply_current_sort(self, data_list):
+        """Apply the current sort to the data."""
+        sort_text = self.sort_combo.currentText()
+        
+        if sort_text == 'Amount':
+            return sorted(data_list, key=lambda x: x[1]['amount'], reverse=True)
+        elif sort_text == 'Name':
+            return sorted(data_list, key=lambda x: x[0])
+        elif sort_text == 'Saturation Index':
+            return sorted(data_list, key=lambda x: x[1]['saturation_index'], reverse=True)
+        elif sort_text == 'Type':
+            return sorted(data_list, key=lambda x: x[1]['type'])
+        else:
+            return data_list
+            
+    def apply_filter(self):
+        """Apply the selected filter."""
+        # This will be called when filter changes
+        # The actual filtering is done in update_results
+        pass
+        
+    def apply_sort(self):
+        """Apply the selected sort."""
+        # This will be called when sort changes
+        # The actual sorting is done in update_results
+        pass
+        
+    def export_data(self):
+        """Export precipitation data to CSV."""
+        # TODO: Implement CSV export
+        QMessageBox.information(self, "Export", "Export functionality will be implemented soon.")
+        
+    def clear_results(self):
+        """Clear the precipitation table and summary."""
+        self.precipitation_table.setRowCount(0)
+        self.summary_text.clear() 
+
+
+ 
+            for mineral, si in sorted(undersaturated_minerals, key=lambda x: x[1])[:5]:
+                lines.append(f"  {mineral}: SI = {si:.3f}")
+            
+        self.summary_text.setPlainText("\n".join(lines))
+        
+    def apply_current_filter(self, data_list):
+        """Apply the current filter to the data."""
+        filter_text = self.filter_combo.currentText()
+        
+        if filter_text == 'All Minerals':
+            return data_list
+        elif filter_text == 'Precipitating Only':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Precipitating']
+        elif filter_text == 'Saturated Only':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Saturated']
+        elif filter_text == 'Near Saturation':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Near Saturation']
+        elif filter_text == 'Undersaturated Only':
+            return [(name, data) for name, data in data_list 
+                   if data['status'] == 'Undersaturated']
+        else:
+            return data_list
+            
+    def apply_current_sort(self, data_list):
+        """Apply the current sort to the data."""
+        sort_text = self.sort_combo.currentText()
+        
+        if sort_text == 'Amount':
+            return sorted(data_list, key=lambda x: x[1]['amount'], reverse=True)
+        elif sort_text == 'Name':
+            return sorted(data_list, key=lambda x: x[0])
+        elif sort_text == 'Saturation Index':
+            return sorted(data_list, key=lambda x: x[1]['saturation_index'], reverse=True)
+        elif sort_text == 'Type':
+            return sorted(data_list, key=lambda x: x[1]['type'])
+        else:
+            return data_list
+            
+    def apply_filter(self):
+        """Apply the selected filter."""
+        # This will be called when filter changes
+        # The actual filtering is done in update_results
+        pass
+        
+    def apply_sort(self):
+        """Apply the selected sort."""
+        # This will be called when sort changes
+        # The actual sorting is done in update_results
+        pass
+        
+    def export_data(self):
+        """Export precipitation data to CSV."""
+        # TODO: Implement CSV export
+        QMessageBox.information(self, "Export", "Export functionality will be implemented soon.")
+        
+    def clear_results(self):
+        """Clear the precipitation table and summary."""
+        self.precipitation_table.setRowCount(0)
+        self.summary_text.clear() 
+
+
+ 
