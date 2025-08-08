@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "description": "Pitzer activity coefficient model parameters. beta0 and beta1 are in kg/mol, C_phi is in kg²/mol². All parameters are for 25°C unless specified.",
+    "last_updated": "2024-06-10"
+  },
+  "model_info": {
+    "name": "Pitzer Model Parameters",
+    "description": "Pitzer activity coefficient model parameters for ion pair interactions (expand as needed)",
+    "reference": "See PHREEQC and literature for full parameter sets",
+    "temperature": 25.0,
+    "units": {
+      "beta0": "kg/mol",
+      "beta1": "kg/mol",
+      "C_phi": "kg^2/mol^2"
+    }
+  },
+  "ion_params": {
+    "Na+": {"beta0": 0.0765, "beta1": 0.2664, "C_phi": 0.00127},
+    "K+": {"beta0": 0.0483, "beta1": 0.2122, "C_phi": 0.0008},
+    "Ca++": {"beta0": 0.3159, "beta1": 1.614, "C_phi": 0.00034},
+    "Cl-": {"beta0": 0.1465, "beta1": 0.3074, "C_phi": 0.0004},
+    "SO4--": {"beta0": 0.0298, "beta1": 0.2, "C_phi": 0.0438}
+  }
+} 

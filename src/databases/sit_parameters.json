@@ -1,0 +1,488 @@
+{
+  "_meta": {
+    "description": "Specific Ion Interaction Theory (SIT) parameters. epsilon values are in kg/mol, temperature coefficients are in kg/mol/K. All parameters are for 25°C unless specified.",
+    "last_updated": "2024-06-10"
+  },
+  "model_info": {
+    "name": "Specific Ion Interaction Theory (SIT)",
+    "description": "SIT activity coefficient model parameters for ion pair interactions",
+    "reference": "Grenthe et al. (1997), Chemical Thermodynamics of Uranium",
+    "temperature": 25.0,
+    "units": {
+      "epsilon": "kg/mol",
+      "temperature_coeff": "kg/mol/K"
+    }
+  },
+  "ion_pairs": {
+    "Na+_Cl-": {
+      "epsilon": 0.077,
+      "temperature_coeff": 0.0002
+    },
+    "Na+_OH-": {
+      "epsilon": 0.08,
+      "temperature_coeff": 0.0002
+    },
+    "Na+_NO3-": {
+      "epsilon": 0.06,
+      "temperature_coeff": 0.0002
+    },
+    "Na+_SO4--": {
+      "epsilon": 0.098,
+      "temperature_coeff": 0.0002
+    },
+    "Na+_CO3--": {
+      "epsilon": 0.08,
+      "temperature_coeff": 0.0002
+    },
+    "Na+_PO4---": {
+      "epsilon": 0.12,
+      "temperature_coeff": 0.0002
+    },
+    "K+_Cl-": {
+      "epsilon": 0.048,
+      "temperature_coeff": 0.0002
+    },
+    "K+_OH-": {
+      "epsilon": 0.05,
+      "temperature_coeff": 0.0002
+    },
+    "K+_NO3-": {
+      "epsilon": 0.04,
+      "temperature_coeff": 0.0002
+    },
+    "K+_SO4--": {
+      "epsilon": 0.065,
+      "temperature_coeff": 0.0002
+    },
+    "Ca++_Cl-": {
+      "epsilon": 0.3159,
+      "temperature_coeff": 0.0002
+    },
+    "Ca++_OH-": {
+      "epsilon": 0.32,
+      "temperature_coeff": 0.0002
+    },
+    "Ca++_NO3-": {
+      "epsilon": 0.28,
+      "temperature_coeff": 0.0002
+    },
+    "Ca++_SO4--": {
+      "epsilon": 0.2,
+      "temperature_coeff": 0.0002
+    },
+    "Ca++_CO3--": {
+      "epsilon": 0.25,
+      "temperature_coeff": 0.0002
+    },
+    "Ca++_PO4---": {
+      "epsilon": 0.35,
+      "temperature_coeff": 0.0002
+    },
+    "Mg++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Mg++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Mg++_NO3-": {
+      "epsilon": 0.32,
+      "temperature_coeff": 0.0002
+    },
+    "Mg++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Mg++_CO3--": {
+      "epsilon": 0.28,
+      "temperature_coeff": 0.0002
+    },
+    "Mg++_PO4---": {
+      "epsilon": 0.38,
+      "temperature_coeff": 0.0002
+    },
+    "Fe++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Fe++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Fe++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Fe+++_Cl-": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "Fe+++_OH-": {
+      "epsilon": 0.85,
+      "temperature_coeff": 0.0002
+    },
+    "Fe+++_SO4--": {
+      "epsilon": 0.4,
+      "temperature_coeff": 0.0002
+    },
+    "Fe+++_PO4---": {
+      "epsilon": 0.6,
+      "temperature_coeff": 0.0002
+    },
+    "Al+++_Cl-": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "Al+++_OH-": {
+      "epsilon": 0.85,
+      "temperature_coeff": 0.0002
+    },
+    "Al+++_SO4--": {
+      "epsilon": 0.4,
+      "temperature_coeff": 0.0002
+    },
+    "Al+++_PO4---": {
+      "epsilon": 0.6,
+      "temperature_coeff": 0.0002
+    },
+    "Cu++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Cu++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Cu++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Cu++_PO4---": {
+      "epsilon": 0.38,
+      "temperature_coeff": 0.0002
+    },
+    "Zn++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Zn++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Zn++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Zn++_PO4---": {
+      "epsilon": 0.38,
+      "temperature_coeff": 0.0002
+    },
+    "Pb++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Pb++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Pb++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Pb++_CO3--": {
+      "epsilon": 0.28,
+      "temperature_coeff": 0.0002
+    },
+    "Cd++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Cd++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Cd++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Ni++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Ni++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Ni++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Co++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Co++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Co++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Ag+_Cl-": {
+      "epsilon": 0.0574,
+      "temperature_coeff": 0.0002
+    },
+    "Ag+_OH-": {
+      "epsilon": 0.06,
+      "temperature_coeff": 0.0002
+    },
+    "Ag+_NO3-": {
+      "epsilon": 0.05,
+      "temperature_coeff": 0.0002
+    },
+    "Hg++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Hg++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Hg++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "La+++_Cl-": {
+      "epsilon": 1.6180,
+      "temperature_coeff": 0.0002
+    },
+    "La+++_OH-": {
+      "epsilon": 1.65,
+      "temperature_coeff": 0.0002
+    },
+    "La+++_SO4--": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "La+++_F-": {
+      "epsilon": 1.2,
+      "temperature_coeff": 0.0002
+    },
+    "Ce+++_Cl-": {
+      "epsilon": 1.6180,
+      "temperature_coeff": 0.0002
+    },
+    "Ce+++_OH-": {
+      "epsilon": 1.65,
+      "temperature_coeff": 0.0002
+    },
+    "Ce+++_SO4--": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "Ce+++_F-": {
+      "epsilon": 1.2,
+      "temperature_coeff": 0.0002
+    },
+    "Th++++_Cl-": {
+      "epsilon": 3.0,
+      "temperature_coeff": 0.0002
+    },
+    "Th++++_OH-": {
+      "epsilon": 3.1,
+      "temperature_coeff": 0.0002
+    },
+    "Th++++_SO4--": {
+      "epsilon": 1.5,
+      "temperature_coeff": 0.0002
+    },
+    "Th++++_CO3--": {
+      "epsilon": 2.0,
+      "temperature_coeff": 0.0002
+    },
+    "U++++_Cl-": {
+      "epsilon": 3.0,
+      "temperature_coeff": 0.0002
+    },
+    "U++++_OH-": {
+      "epsilon": 3.1,
+      "temperature_coeff": 0.0002
+    },
+    "U++++_SO4--": {
+      "epsilon": 1.5,
+      "temperature_coeff": 0.0002
+    },
+    "U++++_CO3--": {
+      "epsilon": 2.0,
+      "temperature_coeff": 0.0002
+    },
+    "U++++_PO4---": {
+      "epsilon": 2.5,
+      "temperature_coeff": 0.0002
+    },
+    "Pu++++_Cl-": {
+      "epsilon": 3.0,
+      "temperature_coeff": 0.0002
+    },
+    "Pu++++_OH-": {
+      "epsilon": 3.1,
+      "temperature_coeff": 0.0002
+    },
+    "Pu++++_SO4--": {
+      "epsilon": 1.5,
+      "temperature_coeff": 0.0002
+    },
+    "Pu++++_CO3--": {
+      "epsilon": 2.0,
+      "temperature_coeff": 0.0002
+    },
+    "Pu++++_PO4---": {
+      "epsilon": 2.5,
+      "temperature_coeff": 0.0002
+    },
+    "NH4+_Cl-": {
+      "epsilon": 0.0615,
+      "temperature_coeff": 0.0002
+    },
+    "NH4+_OH-": {
+      "epsilon": 0.065,
+      "temperature_coeff": 0.0002
+    },
+    "NH4+_NO3-": {
+      "epsilon": 0.055,
+      "temperature_coeff": 0.0002
+    },
+    "NH4+_SO4--": {
+      "epsilon": 0.08,
+      "temperature_coeff": 0.0002
+    },
+    "NH4+_CO3--": {
+      "epsilon": 0.07,
+      "temperature_coeff": 0.0002
+    },
+    "Mn++_Cl-": {
+      "epsilon": 0.3521,
+      "temperature_coeff": 0.0002
+    },
+    "Mn++_OH-": {
+      "epsilon": 0.36,
+      "temperature_coeff": 0.0002
+    },
+    "Mn++_SO4--": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "Cr+++_Cl-": {
+      "epsilon": 1.6180,
+      "temperature_coeff": 0.0002
+    },
+    "Cr+++_OH-": {
+      "epsilon": 1.65,
+      "temperature_coeff": 0.0002
+    },
+    "Cr+++_SO4--": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "V+++_Cl-": {
+      "epsilon": 1.6180,
+      "temperature_coeff": 0.0002
+    },
+    "V+++_OH-": {
+      "epsilon": 1.65,
+      "temperature_coeff": 0.0002
+    },
+    "V+++_SO4--": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "Ti+++_Cl-": {
+      "epsilon": 1.6180,
+      "temperature_coeff": 0.0002
+    },
+    "Ti+++_OH-": {
+      "epsilon": 1.65,
+      "temperature_coeff": 0.0002
+    },
+    "Ti+++_SO4--": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "Sc+++_Cl-": {
+      "epsilon": 1.6180,
+      "temperature_coeff": 0.0002
+    },
+    "Sc+++_OH-": {
+      "epsilon": 1.65,
+      "temperature_coeff": 0.0002
+    },
+    "Sc+++_SO4--": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "Ba++_Cl-": {
+      "epsilon": 0.2213,
+      "temperature_coeff": 0.0002
+    },
+    "Ba++_OH-": {
+      "epsilon": 0.23,
+      "temperature_coeff": 0.0002
+    },
+    "Ba++_SO4--": {
+      "epsilon": 0.15,
+      "temperature_coeff": 0.0002
+    },
+    "Ba++_CO3--": {
+      "epsilon": 0.18,
+      "temperature_coeff": 0.0002
+    },
+    "Sr++_Cl-": {
+      "epsilon": 0.2387,
+      "temperature_coeff": 0.0002
+    },
+    "Sr++_OH-": {
+      "epsilon": 0.24,
+      "temperature_coeff": 0.0002
+    },
+    "Sr++_SO4--": {
+      "epsilon": 0.16,
+      "temperature_coeff": 0.0002
+    },
+    "Sr++_CO3--": {
+      "epsilon": 0.19,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "default_parameters": {
+    "monovalent_cation": {
+      "epsilon": 0.06,
+      "temperature_coeff": 0.0002
+    },
+    "divalent_cation": {
+      "epsilon": 0.35,
+      "temperature_coeff": 0.0002
+    },
+    "trivalent_cation": {
+      "epsilon": 0.8,
+      "temperature_coeff": 0.0002
+    },
+    "tetravalent_cation": {
+      "epsilon": 1.5,
+      "temperature_coeff": 0.0002
+    },
+    "monovalent_anion": {
+      "epsilon": 0.06,
+      "temperature_coeff": 0.0002
+    },
+    "divalent_anion": {
+      "epsilon": 0.22,
+      "temperature_coeff": 0.0002
+    },
+    "trivalent_anion": {
+      "epsilon": 0.35,
+      "temperature_coeff": 0.0002
+    }
+  }
+} 

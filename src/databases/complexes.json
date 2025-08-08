@@ -1,0 +1,2427 @@
+[
+  {
+    "product": "Ag(CN)2-",
+    "reactants": {
+      "Ag+": 1,
+      "CN-": 2
+    },
+    "logK": -21.1,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Ag(OH)2-",
+    "reactants": {
+      "Ag+": 1,
+      "H2O": 2
+    },
+    "logK": -24.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Ag+",
+    "reactants": {
+      "Ag+": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AgCl",
+    "reactants": {
+      "Ag+": 1,
+      "Cl-": 1
+    },
+    "logK": -3.31,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AgCl2-",
+    "reactants": {
+      "Ag+": 1,
+      "Cl-": 2
+    },
+    "logK": -5.25,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AgOH",
+    "reactants": {
+      "Ag+": 1,
+      "H2O": 1
+    },
+    "logK": -12.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlOH++",
+    "reactants": {
+      "Al+++": 1,
+      "H2O": 1
+    },
+    "logK": -5.0,
+    "enthalpy": 11.49,
+    "Analytical": [
+      -38.253,
+      0.0,
+      656.27,
+      14.327,
+      0,
+      0
+    ],
+    "delta_h": 11.49
+  },
+  {
+    "product": "Al(OH)2+",
+    "reactants": {
+      "Al+++": 1,
+      "H2O": 2
+    },
+    "logK": -10.1,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Al(OH)3",
+    "reactants": {
+      "Al+++": 1,
+      "H2O": 3
+    },
+    "logK": -16.9,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Al(OH)4-",
+    "reactants": {
+      "Al+++": 1,
+      "H2O": 4
+    },
+    "logK": -22.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Al(SO4)2-",
+    "reactants": {
+      "Al+++": 1,
+      "SO4--": 2
+    },
+    "logK": 2.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Al2H3SiO4+++",
+    "reactants": {
+      "Al+++": 2,
+      "H3SiO4-": 1
+    },
+    "logK": 6.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlB(OH)4++",
+    "reactants": {
+      "Al+++": 1,
+      "B(OH)4-": 1
+    },
+    "logK": 1.8,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlCl2+",
+    "reactants": {
+      "Al+++": 1,
+      "Cl-": 2
+    },
+    "logK": 0.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlCl3",
+    "reactants": {
+      "Al+++": 1,
+      "Cl-": 3
+    },
+    "logK": -1.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlF2+",
+    "reactants": {
+      "Al+++": 1,
+      "F-": 2
+    },
+    "logK": 6.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlF3",
+    "reactants": {
+      "Al+++": 1,
+      "F-": 3
+    },
+    "logK": 12.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlF4-",
+    "reactants": {
+      "Al+++": 1,
+      "F-": 4
+    },
+    "logK": 13.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlFeH3SiO4+++",
+    "reactants": {
+      "Al+++": 1,
+      "Fe+++": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 6.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlH2PO4++",
+    "reactants": {
+      "Al+++": 1,
+      "H2PO4-": 1
+    },
+    "logK": 2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlH2SiO4+",
+    "reactants": {
+      "Al+++": 1,
+      "H2SiO4--": 1
+    },
+    "logK": -5.8,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlH3SiO4++",
+    "reactants": {
+      "Al+++": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 4.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlHPO4+",
+    "reactants": {
+      "Al+++": 1,
+      "HPO4--": 1
+    },
+    "logK": 5.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlPO4",
+    "reactants": {
+      "Al+++": 1,
+      "PO4---": 1
+    },
+    "logK": 8.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AlSO4+",
+    "reactants": {
+      "Al+++": 1,
+      "SO4--": 1
+    },
+    "logK": 2.3,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "AsO4---",
+    "reactants": {
+      "HAsO4--": 1,
+      "H+": -1
+    },
+    "logK": -11.53,
+    "enthalpy": -4.0,
+    "delta_h": -4.0
+  },
+  {
+    "product": "Au(CN)2-",
+    "reactants": {
+      "Au+": 1,
+      "CN-": 2
+    },
+    "logK": 38.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "B(OH)4-",
+    "reactants": {
+      "H3BO3": 1,
+      "H+": -1
+    },
+    "logK": -9.24,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "BF(OH)3-",
+    "reactants": {
+      "H3BO3": 1,
+      "F-": 1
+    },
+    "logK": 0.4,
+    "delta_h": 7.7404,
+    "enthalpy": null
+  },
+  {
+    "product": "BF2(OH)2- + OH-",
+    "reactants": {
+      "BF2(OH)2-": 1,
+      "OH-": 1
+    },
+    "logK": -7.63,
+    "delta_h": 6.769712,
+    "enthalpy": null
+  },
+  {
+    "product": "BF3OH- + 2 OH-",
+    "reactants": {
+      "BF3OH-": 1,
+      "OH-": 2
+    },
+    "logK": -13.67,
+    "delta_h": -6.752976,
+    "enthalpy": null
+  },
+  {
+    "product": "BF4- + 3 OH-",
+    "reactants": {
+      "BF4-": 1,
+      "OH-": 3
+    },
+    "logK": -20.28,
+    "delta_h": -7.723664,
+    "enthalpy": null
+  },
+  {
+    "product": "BaCO3",
+    "reactants": {
+      "Ba++": 1,
+      "CO3--": 1
+    },
+    "logK": 2.71,
+    "delta_h": 14.877363,
+    "enthalpy": null
+  },
+  {
+    "product": "BaH3SiO4+",
+    "reactants": {
+      "Ba++": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 3.1,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "BaHCO3+",
+    "reactants": {
+      "Ba++": 1,
+      "HCO3-": 1
+    },
+    "logK": 0.982,
+    "delta_h": 23.300696,
+    "Analytical": [
+      -3.0938,
+      0.013669,
+      0,
+      0,
+      0,
+      0
+    ],
+    "enthalpy": null
+  },
+  {
+    "product": "BaOH+",
+    "reactants": {
+      "Ba++": 1,
+      "OH-": 1
+    },
+    "logK": -12.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "BaSO4",
+    "reactants": {
+      "Ba++": 1,
+      "SO4--": 1
+    },
+    "logK": 2.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CN-",
+    "reactants": {
+      "HCN": 1,
+      "H+": -1
+    },
+    "logK": -9.21,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CO2 + H2O",
+    "reactants": {
+      "CO3--": 1,
+      "H+": 2
+    },
+    "logK": -16.681,
+    "delta_h": -24.007792,
+    "enthalpy": null
+  },
+  {
+    "product": "CO3--",
+    "reactants": {
+      "CO3--": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+
+  {
+    "product": "Ca++",
+    "reactants": {
+      "Ca++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaB(OH)4+",
+    "reactants": {
+      "Ca++": 1,
+      "B(OH)4-": 1
+    },
+    "logK": 1.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaCO3",
+    "reactants": {
+      "Ca++": 1,
+      "CO3--": 1
+    },
+    "logK": 3.22,
+    "delta_h": -19.0,
+    "delta_h_source": "PHREEQC v3, CaCO3(aq) formation",
+    "enthalpy": null
+  },
+  {
+    "product": "CaCl+",
+    "reactants": {
+      "Ca++": 1,
+      "Cl-": 1
+    },
+    "logK": -0.837,
+    "delta_h": 2.0,
+    "delta_h_source": "PHREEQC v3, CaCl+ formation",
+    "enthalpy": null
+  },
+  {
+    "product": "CaCl2",
+    "reactants": {
+      "Ca++": 1,
+      "Cl-": 2
+    },
+    "logK": -1.117,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaF+",
+    "reactants": {
+      "Ca++": 1,
+      "F-": 1
+    },
+    "logK": 0.6,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaF2",
+    "reactants": {
+      "Ca++": 1,
+      "F-": 2
+    },
+    "logK": -0.6,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaH2PO4+",
+    "reactants": {
+      "Ca++": 1,
+      "H2PO4-": 1
+    },
+    "logK": 0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaH2SiO4",
+    "reactants": {
+      "Ca++": 1,
+      "H4SiO4": 1,
+      "H+": -1
+    },
+    "logK": -7.1,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaH3SiO4+",
+    "reactants": {
+      "Ca++": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 2.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaHCO3+",
+    "reactants": {
+      "Ca++": 1,
+      "HCO3-": 1
+    },
+    "logK": 1.27,
+    "delta_h": -8.0,
+    "delta_h_source": "PHREEQC v3, CaHCO3+ formation",
+    "enthalpy": null
+  },
+  {
+    "product": "CaHPO4",
+    "reactants": {
+      "Ca++": 1,
+      "HPO4--": 1
+    },
+    "logK": 2.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaHSO4+",
+    "reactants": {
+      "Ca++": 1,
+      "HSO4-": 1
+    },
+    "logK": -1.08,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaOH+",
+    "reactants": {
+      "Ca++": 1,
+      "OH-": 1
+    },
+    "logK": -1.22,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaPO4-",
+    "reactants": {
+      "Ca++": 1,
+      "PO4---": 1
+    },
+    "logK": 5.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CaSO4",
+    "reactants": {
+      "Ca++": 1,
+      "SO4--": 1
+    },
+    "logK": 2.3,
+    "delta_h": -13.0,
+    "delta_h_source": "PHREEQC v3, CaSO4(aq) formation",
+    "enthalpy": null
+  },
+  {
+    "product": "Cd(CN)2",
+    "reactants": {
+      "Cd++": 1,
+      "CN-": 2
+    },
+    "logK": -16.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cd(CN)3-",
+    "reactants": {
+      "Cd++": 1,
+      "CN-": 3
+    },
+    "logK": -19.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cd(CN)4-2",
+    "reactants": {
+      "Cd++": 1,
+      "CN-": 4
+    },
+    "logK": -21.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cd(OH)2",
+    "reactants": {
+      "Cd++": 1,
+      "H2O": 2
+    },
+    "logK": -16.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cd(OH)3-",
+    "reactants": {
+      "Cd++": 1,
+      "H2O": 3
+    },
+    "logK": -28.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cd++",
+    "reactants": {
+      "Cd++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CdCO3",
+    "reactants": {
+      "Cd++": 1,
+      "CO3--": 1
+    },
+    "logK": -4.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CdCl+",
+    "reactants": {
+      "Cd++": 1,
+      "Cl-": 1
+    },
+    "logK": -1.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CdCl2",
+    "reactants": {
+      "Cd++": 1,
+      "Cl-": 2
+    },
+    "logK": -1.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CdOH+",
+    "reactants": {
+      "Cd++": 1,
+      "H2O": 1
+    },
+    "logK": -9.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CdSO4",
+    "reactants": {
+      "Cd++": 1,
+      "SO4--": 1
+    },
+    "logK": -2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cl-",
+    "reactants": {
+      "Cl-": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Co(CN)6-3",
+    "reactants": {
+      "Co++": 1,
+      "CN-": 6
+    },
+    "logK": -19.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Co(OH)2",
+    "reactants": {
+      "Co++": 1,
+      "H2O": 2
+    },
+    "logK": -20.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Co(OH)3-",
+    "reactants": {
+      "Co++": 1,
+      "H2O": 3
+    },
+    "logK": -31.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Co++",
+    "reactants": {
+      "Co++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CoCO3",
+    "reactants": {
+      "Co++": 1,
+      "CO3--": 1
+    },
+    "logK": -7.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CoCl+",
+    "reactants": {
+      "Co++": 1,
+      "Cl-": 1
+    },
+    "logK": -0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CoOH+",
+    "reactants": {
+      "Co++": 1,
+      "OH-": 1
+    },
+    "logK": -9.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CoSO4",
+    "reactants": {
+      "Co++": 1,
+      "SO4--": 1
+    },
+    "logK": -2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cr(OH)2+",
+    "reactants": {
+      "Cr+++": 1,
+      "H2O": 2
+    },
+    "logK": -9.0,
+    "enthalpy": 26.4,
+    "delta_h": 26.4
+  },
+  {
+    "product": "Cr(OH)3",
+    "reactants": {
+      "Cr+++": 1,
+      "H2O": 3
+    },
+    "logK": -18.0,
+    "enthalpy": 39.7,
+    "delta_h": 39.7
+  },
+  {
+    "product": "Cr(OH)4-",
+    "reactants": {
+      "Cr+++": 1,
+      "H2O": 4
+    },
+    "logK": -25.0,
+    "enthalpy": 52.9,
+    "delta_h": 52.9
+  },
+  {
+    "product": "CrOH++",
+    "reactants": {
+      "Cr+++": 1,
+      "H2O": 1
+    },
+    "logK": -4.0,
+    "enthalpy": 12.8,
+    "delta_h": 12.8
+  },
+  {
+    "product": "Cu(CN)2-",
+    "reactants": {
+      "Cu++": 1,
+      "CN-": 2
+    },
+    "logK": -16.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cu(CN)3-2",
+    "reactants": {
+      "Cu++": 1,
+      "CN-": 3
+    },
+    "logK": -28.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cu(CN)4-3",
+    "reactants": {
+      "Cu++": 1,
+      "CN-": 4
+    },
+    "logK": -30.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cu(OH)2",
+    "reactants": {
+      "Cu++": 1,
+      "H2O": 2
+    },
+    "logK": -14.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cu(OH)3-",
+    "reactants": {
+      "Cu++": 1,
+      "H2O": 3
+    },
+    "logK": -20.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Cu++",
+    "reactants": {
+      "Cu++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CuCO3",
+    "reactants": {
+      "Cu++": 1,
+      "CO3--": 1
+    },
+    "logK": -6.77,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CuCl+",
+    "reactants": {
+      "Cu++": 1,
+      "Cl-": 1
+    },
+    "logK": -0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CuCl2",
+    "reactants": {
+      "Cu++": 1,
+      "Cl-": 2
+    },
+    "logK": -1.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CuHCO3+",
+    "reactants": {
+      "Cu++": 1,
+      "HCO3-": 1
+    },
+    "logK": -2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CuOH+",
+    "reactants": {
+      "Cu++": 1,
+      "H2O": 1
+    },
+    "logK": -7.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "CuSO4",
+    "reactants": {
+      "Cu++": 1,
+      "SO4--": 1
+    },
+    "logK": -2.3,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(CN)6-3",
+    "reactants": {
+      "Fe+++": 1,
+      "CN-": 6
+    },
+    "logK": -43.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(CN)6-4",
+    "reactants": {
+      "Fe++": 1,
+      "CN-": 6
+    },
+    "logK": -35.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(HS)2",
+    "reactants": {
+      "Fe++": 1,
+      "HS-": 2
+    },
+    "logK": -8.95,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(HS)3-",
+    "reactants": {
+      "Fe++": 1,
+      "HS-": 3
+    },
+    "logK": -10.987,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(OH)2",
+    "reactants": {
+      "Fe++": 1,
+      "H2O": 2
+    },
+    "logK": -20.6,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(OH)2+",
+    "reactants": {
+      "Fe+++": 1,
+      "H2O": 2
+    },
+    "logK": -2.19,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(OH)3",
+    "reactants": {
+      "Fe+++": 1,
+      "H2O": 3
+    },
+    "logK": -16.9,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(OH)3-",
+    "reactants": {
+      "Fe++": 1,
+      "H2O": 3
+    },
+    "logK": -31.0,
+    "delta_h": 126.7752,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(OH)4-",
+    "reactants": {
+      "Fe+++": 1,
+      "H2O": 4
+    },
+    "logK": -22.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe(SO4)2-",
+    "reactants": {
+      "Fe+++": 1,
+      "SO4--": 2
+    },
+    "logK": 2.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Fe2H3SiO4+++",
+    "reactants": {
+      "Fe+++": 2,
+      "H3SiO4-": 1
+    },
+    "logK": 5.8,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeB(OH)4+",
+    "reactants": {
+      "Fe++": 1,
+      "B(OH)4-": 1
+    },
+    "logK": 1.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeB(OH)4++",
+    "reactants": {
+      "Fe+++": 1,
+      "B(OH)4-": 1
+    },
+    "logK": 1.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeCO3",
+    "reactants": {
+      "Fe++": 1,
+      "CO3--": 1
+    },
+    "logK": 1.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeCl+",
+    "reactants": {
+      "Fe++": 1,
+      "Cl-": 1
+    },
+    "logK": 0.5,
+    "delta_h": 2.0,
+    "delta_h_source": "PHREEQC v3, FeCl+ formation",
+    "enthalpy": null
+  },
+  {
+    "product": "FeCl2+",
+    "reactants": {
+      "Fe+++": 1,
+      "Cl-": 2
+    },
+    "logK": 0.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeCl3",
+    "reactants": {
+      "Fe+++": 1,
+      "Cl-": 3
+    },
+    "logK": -1.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeF+",
+    "reactants": {
+      "Fe++": 1,
+      "F-": 1
+    },
+    "logK": 2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeF2",
+    "reactants": {
+      "Fe++": 1,
+      "F-": 2
+    },
+    "logK": 3.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeF2+",
+    "reactants": {
+      "Fe+++": 1,
+      "F-": 2
+    },
+    "logK": 8.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeF3",
+    "reactants": {
+      "Fe+++": 1,
+      "F-": 3
+    },
+    "logK": 10.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeF4-",
+    "reactants": {
+      "Fe+++": 1,
+      "F-": 4
+    },
+    "logK": 12.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeH2PO4+",
+    "reactants": {
+      "Fe++": 1,
+      "H2PO4-": 1
+    },
+    "logK": 0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeH2PO4++",
+    "reactants": {
+      "Fe+++": 1,
+      "H2PO4-": 1
+    },
+    "logK": 2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeH2SiO4",
+    "reactants": {
+      "Fe++": 1,
+      "H4SiO4": 1,
+      "H+": -1
+    },
+    "logK": -6.3,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeH3SiO4+",
+    "reactants": {
+      "Fe++": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 3.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeHCO3+",
+    "reactants": {
+      "Fe++": 1,
+      "HCO3-": 1
+    },
+    "logK": 0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeHPO4",
+    "reactants": {
+      "Fe++": 1,
+      "HPO4--": 1
+    },
+    "logK": 2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeHPO4+",
+    "reactants": {
+      "Fe+++": 1,
+      "HPO4--": 1
+    },
+    "logK": 5.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeHSO4+",
+    "reactants": {
+      "Fe++": 1,
+      "HSO4-": 1
+    },
+    "logK": -1.08,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeOH+",
+    "reactants": {
+      "Fe++": 1,
+      "H2O": 1
+    },
+    "logK": -9.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeOH++",
+    "reactants": {
+      "Fe+++": 1,
+      "H2O": 1
+    },
+    "logK": -2.19,
+    "enthalpy": 10.4,
+    "Analytical": [
+      -38.253,
+      0.0,
+      656.27,
+      14.327,
+      0,
+      0
+    ],
+    "delta_h": 10.4
+  },
+  {
+    "product": "FePO4",
+    "reactants": {
+      "Fe+++": 1,
+      "PO4---": 1
+    },
+    "logK": 8.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FePO4-",
+    "reactants": {
+      "Fe++": 1,
+      "PO4---": 1
+    },
+    "logK": 5.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "FeSO4",
+    "reactants": {
+      "Fe++": 1,
+      "SO4--": 1
+    },
+    "logK": 2.2,
+    "delta_h": -13.0,
+    "delta_h_source": "PHREEQC v3, FeSO4(aq) formation",
+    "enthalpy": null
+  },
+  {
+    "product": "FeSO4+",
+    "reactants": {
+      "Fe+++": 1,
+      "SO4--": 1
+    },
+    "logK": 2.1,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "H2AsO4-",
+    "reactants": {
+      "H3AsO4": 1,
+      "H+": -1
+    },
+    "logK": -2.2,
+    "enthalpy": -6.0,
+    "delta_h": -6.0
+  },
+  {
+    "product": "H2BO3- + H+",
+    "reactants": {
+      "H2BO3-": 1,
+      "H+": 1
+    },
+    "logK": 9.24,
+    "delta_h": 13.489216,
+    "enthalpy": null
+  },
+  {
+    "product": "H2CO3",
+    "reactants": {
+      "H2CO3": 1
+    },
+    "logK": 0.0,
+    "enthalpy": null,
+    "delta_h": null
+  },
+  {
+    "product": "H2PO4-",
+    "reactants": {
+      "H3PO4": 1,
+      "H+": -1
+    },
+    "logK": -2.15,
+    "enthalpy": -7.5,
+    "delta_h": -7.5
+  },
+  {
+    "product": "H2S",
+    "reactants": {
+      "H2S": 1
+    },
+    "logK": 0.0,
+    "enthalpy": null,
+    "delta_h": null
+  },
+  {
+    "product": "H2SiO4--",
+    "reactants": {
+      "H4SiO4": 1,
+      "H+": -2
+    },
+    "logK": -23.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "H3AsO4",
+    "reactants": {
+      "H3AsO4": 1
+    },
+    "logK": 0.0,
+    "enthalpy": null,
+    "delta_h": null
+  },
+  {
+    "product": "H3BO3",
+    "reactants": {
+      "H3BO3": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "H3PO4",
+    "reactants": {
+      "H3PO4": 1
+    },
+    "logK": 0.0,
+    "enthalpy": null,
+    "delta_h": null
+  },
+  {
+    "product": "H3SiO4-",
+    "reactants": {
+      "H4SiO4": 1,
+      "H+": -1
+    },
+    "logK": -9.83,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "H4SiO4",
+    "reactants": {
+      "H4SiO4": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HAsO4--",
+    "reactants": {
+      "H2AsO4-": 1,
+      "H+": -1
+    },
+    "logK": -6.98,
+    "enthalpy": -5.0,
+    "delta_h": -5.0
+  },
+  {
+    "product": "HCN",
+    "reactants": {
+      "HCN": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HCO3-",
+    "reactants": {
+      "HCO3-": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HPO4--",
+    "reactants": {
+      "H2PO4-": 1,
+      "H+": -1
+    },
+    "logK": -7.2,
+    "enthalpy": -5.4,
+    "delta_h": -5.4
+  },
+  {
+    "product": "HS-",
+    "reactants": {
+      "H2S": 1,
+      "H+": -1
+    },
+    "logK": -7.05,
+    "enthalpy": -3.0,
+    "delta_h": -3.0
+  },
+  {
+    "product": "Hg(OH)2",
+    "reactants": {
+      "Hg++": 1,
+      "H2O": 2
+    },
+    "logK": -6.9,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Hg(OH)3-",
+    "reactants": {
+      "Hg++": 1,
+      "H2O": 3
+    },
+    "logK": -20.3,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Hg++",
+    "reactants": {
+      "Hg++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HgCl+",
+    "reactants": {
+      "Hg++": 1,
+      "Cl-": 1
+    },
+    "logK": -7.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HgCl2",
+    "reactants": {
+      "Hg++": 1,
+      "Cl-": 2
+    },
+    "logK": -13.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HgCl3-",
+    "reactants": {
+      "Hg++": 1,
+      "Cl-": 3
+    },
+    "logK": -14.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HgCl4-2",
+    "reactants": {
+      "Hg++": 1,
+      "Cl-": 4
+    },
+    "logK": -15.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "HgOH+",
+    "reactants": {
+      "Hg++": 1,
+      "H2O": 1
+    },
+    "logK": -3.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "K+",
+    "reactants": {
+      "K+": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KB(OH)4",
+    "reactants": {
+      "K+": 1,
+      "B(OH)4-": 1
+    },
+    "logK": 0.3,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KCO3-",
+    "reactants": {
+      "K+": 1,
+      "CO3--": 1
+    },
+    "logK": 0.65,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KCl",
+    "reactants": {
+      "K+": 1,
+      "Cl-": 1
+    },
+    "logK": -0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KH2PO4",
+    "reactants": {
+      "K+": 1,
+      "H2PO4-": 1
+    },
+    "logK": 0.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KH3SiO4",
+    "reactants": {
+      "K+": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 1.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KHCO3",
+    "reactants": {
+      "K+": 1,
+      "HCO3-": 1
+    },
+    "logK": 0.4,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KHPO4-",
+    "reactants": {
+      "K+": 1,
+      "HPO4--": 1
+    },
+    "logK": -0.29,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KOH",
+    "reactants": {
+      "K+": 1,
+      "OH-": 1
+    },
+    "logK": -10.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "KSO4-",
+    "reactants": {
+      "K+": 1,
+      "SO4--": 1
+    },
+    "logK": 0.22,
+    "delta_h": -5.0,
+    "delta_h_source": "PHREEQC v3, KSO4- formation",
+    "enthalpy": null
+  },
+  {
+    "product": "Mg(OH)2",
+    "reactants": {
+      "Mg++": 1,
+      "OH-": 2
+    },
+    "logK": -21.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Mg++",
+    "reactants": {
+      "Mg++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgB(OH)4+",
+    "reactants": {
+      "Mg++": 1,
+      "B(OH)4-": 1
+    },
+    "logK": 0.8,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgCO3",
+    "reactants": {
+      "Mg++": 1,
+      "CO3--": 1
+    },
+    "logK": 2.88,
+    "delta_h": -16.0,
+    "delta_h_source": "PHREEQC v3, MgCO3(aq) formation",
+    "enthalpy": null
+  },
+  {
+    "product": "MgCl+",
+    "reactants": {
+      "Mg++": 1,
+      "Cl-": 1
+    },
+    "logK": 0.54,
+    "delta_h": 2.0,
+    "delta_h_source": "PHREEQC v3, MgCl+ formation",
+    "enthalpy": null
+  },
+  {
+    "product": "MgCl2",
+    "reactants": {
+      "Mg++": 1,
+      "Cl-": 2
+    },
+    "logK": 0.1,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgF+",
+    "reactants": {
+      "Mg++": 1,
+      "F-": 1
+    },
+    "logK": 0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgF2",
+    "reactants": {
+      "Mg++": 1,
+      "F-": 2
+    },
+    "logK": -0.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgH2PO4+",
+    "reactants": {
+      "Mg++": 1,
+      "H2PO4-": 1
+    },
+    "logK": 0.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgH2SiO4",
+    "reactants": {
+      "Mg++": 1,
+      "H4SiO4": 1,
+      "H+": -1
+    },
+    "logK": -7.25,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgH3SiO4+",
+    "reactants": {
+      "Mg++": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 2.58,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgHCO3+",
+    "reactants": {
+      "Mg++": 1,
+      "HCO3-": 1
+    },
+    "logK": 0.94,
+    "delta_h": -7.0,
+    "delta_h_source": "PHREEQC v3, MgHCO3+ formation",
+    "enthalpy": null
+  },
+  {
+    "product": "MgHPO4",
+    "reactants": {
+      "Mg++": 1,
+      "HPO4--": 1
+    },
+    "logK": 1.8,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgOH+",
+    "reactants": {
+      "Mg++": 1,
+      "OH-": 1
+    },
+    "logK": -11.44,
+    "delta_h": 66.743168,
+    "enthalpy": null
+  },
+  {
+    "product": "MgPO4-",
+    "reactants": {
+      "Mg++": 1,
+      "PO4---": 1
+    },
+    "logK": 4.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "MgSO4",
+    "reactants": {
+      "Mg++": 1,
+      "SO4--": 1
+    },
+    "logK": 2.11,
+    "delta_h": -13.0,
+    "delta_h_source": "PHREEQC v3, MgSO4(aq) formation",
+    "enthalpy": null
+  },
+  {
+    "product": "Mn(OH)2",
+    "reactants": {
+      "Mn++": 1,
+      "H2O": 2
+    },
+    "logK": -14.0,
+    "enthalpy": 32.1,
+    "delta_h": 32.1
+  },
+  {
+    "product": "Mn(OH)3-",
+    "reactants": {
+      "Mn++": 1,
+      "H2O": 3
+    },
+    "logK": -25.0,
+    "enthalpy": 47.8,
+    "delta_h": 47.8
+  },
+  {
+    "product": "MnOH+",
+    "reactants": {
+      "Mn++": 1,
+      "H2O": 1
+    },
+    "logK": -3.36,
+    "enthalpy": 16.3,
+    "delta_h": 16.3
+  },
+  {
+    "product": "NH3",
+    "reactants": {
+      "NH4+": 1,
+      "H+": -1
+    },
+    "logK": -9.25,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4+",
+    "reactants": {
+      "NH4+": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4CO3-",
+    "reactants": {
+      "NH4+": 1,
+      "CO3--": 1
+    },
+    "logK": 0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4Cl",
+    "reactants": {
+      "NH4+": 1,
+      "Cl-": 1
+    },
+    "logK": -0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4F",
+    "reactants": {
+      "NH4+": 1,
+      "F-": 1
+    },
+    "logK": -0.3,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4H2PO4",
+    "reactants": {
+      "NH4+": 1,
+      "H2PO4-": 1
+    },
+    "logK": 0.3,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4HCO3",
+    "reactants": {
+      "NH4+": 1,
+      "HCO3-": 1
+    },
+    "logK": 0.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4HPO4-",
+    "reactants": {
+      "NH4+": 1,
+      "HPO4--": 1
+    },
+    "logK": -0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4OH",
+    "reactants": {
+      "NH4+": 1,
+      "OH-": 1
+    },
+    "logK": -10.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NH4SO4-",
+    "reactants": {
+      "NH4+": 1,
+      "SO4--": 1
+    },
+    "logK": -1.11,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Na+",
+    "reactants": {
+      "Na+": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaB(OH)4",
+    "reactants": {
+      "Na+": 1,
+      "B(OH)4-": 1
+    },
+    "logK": 0.4,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaCO3-",
+    "reactants": {
+      "Na+": 1,
+      "CO3--": 1
+    },
+    "logK": -1.27,
+    "delta_h": 37.27944,
+    "enthalpy": null
+  },
+  {
+    "product": "NaCl",
+    "reactants": {
+      "Na+": 1,
+      "Cl-": 1
+    },
+    "logK": -0.77,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaF",
+    "reactants": {
+      "Na+": 1,
+      "F-": 1
+    },
+    "logK": 0.24,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaH2PO4",
+    "reactants": {
+      "Na+": 1,
+      "H2PO4-": 1
+    },
+    "logK": 0.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaH3SiO4",
+    "reactants": {
+      "Na+": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 0.8,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaHCO3",
+    "reactants": {
+      "Na+": 1,
+      "HCO3-": 1
+    },
+    "logK": 0.25,
+    "delta_h": -3.0,
+    "delta_h_source": "PHREEQC v3, NaHCO3(aq) formation",
+    "enthalpy": null
+  },
+  {
+    "product": "NaHPO4-",
+    "reactants": {
+      "Na+": 1,
+      "HPO4--": 1
+    },
+    "logK": -0.29,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaOH",
+    "reactants": {
+      "Na+": 1,
+      "OH-": 1
+    },
+    "logK": -10.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NaSO4-",
+    "reactants": {
+      "Na+": 1,
+      "SO4--": 1
+    },
+    "logK": 0.14,
+    "delta_h": -5.0,
+    "delta_h_source": "PHREEQC v3, NaSO4- formation",
+    "enthalpy": null
+  },
+  {
+    "product": "Ni(CN)4-2",
+    "reactants": {
+      "Ni++": 1,
+      "CN-": 4
+    },
+    "logK": -31.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Ni(OH)2",
+    "reactants": {
+      "Ni++": 1,
+      "H2O": 2
+    },
+    "logK": -19.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Ni(OH)3-",
+    "reactants": {
+      "Ni++": 1,
+      "H2O": 3
+    },
+    "logK": -30.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Ni++",
+    "reactants": {
+      "Ni++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NiCO3",
+    "reactants": {
+      "Ni++": 1,
+      "CO3--": 1
+    },
+    "logK": -6.87,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NiCl+",
+    "reactants": {
+      "Ni++": 1,
+      "Cl-": 1
+    },
+    "logK": -0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NiOH+",
+    "reactants": {
+      "Ni++": 1,
+      "H2O": 1
+    },
+    "logK": -4.6,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "NiSO4",
+    "reactants": {
+      "Ni++": 1,
+      "SO4--": 1
+    },
+    "logK": -2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "OH- + H+",
+    "reactants": {
+      "OH-": 1,
+      "H+": 1
+    },
+    "logK": -14.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "PO4---",
+    "reactants": {
+      "HPO4--": 1,
+      "H+": -1
+    },
+    "logK": -12.35,
+    "enthalpy": -4.8,
+    "delta_h": -4.8
+  },
+  {
+    "product": "Pb(OH)2",
+    "reactants": {
+      "Pb++": 1,
+      "H2O": 2
+    },
+    "logK": -17.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Pb(OH)3-",
+    "reactants": {
+      "Pb++": 1,
+      "H2O": 3
+    },
+    "logK": -28.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Pb++",
+    "reactants": {
+      "Pb++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "PbCO3",
+    "reactants": {
+      "Pb++": 1,
+      "CO3--": 1
+    },
+    "logK": -7.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "PbCl+",
+    "reactants": {
+      "Pb++": 1,
+      "Cl-": 1
+    },
+    "logK": -1.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "PbCl2",
+    "reactants": {
+      "Pb++": 1,
+      "Cl-": 2
+    },
+    "logK": -1.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "PbOH+",
+    "reactants": {
+      "Pb++": 1,
+      "H2O": 1
+    },
+    "logK": -7.7,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "PbSO4",
+    "reactants": {
+      "Pb++": 1,
+      "SO4--": 1
+    },
+    "logK": -2.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "S--",
+    "reactants": {
+      "HS-": 1,
+      "H+": -1
+    },
+    "logK": -11.96,
+    "enthalpy": -2.0,
+    "delta_h": -2.0
+  },
+  {
+    "product": "SO4--",
+    "reactants": {
+      "SO4--": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "SrCO3",
+    "reactants": {
+      "Sr++": 1,
+      "CO3--": 1
+    },
+    "logK": 2.81,
+    "delta_h": 21.87601,
+    "Analytical": [
+      -1.019,
+      0.012826,
+      0,
+      0,
+      0,
+      0
+    ],
+    "enthalpy": null
+  },
+  {
+    "product": "SrH3SiO4+",
+    "reactants": {
+      "Sr++": 1,
+      "H3SiO4-": 1
+    },
+    "logK": 2.8,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "SrHCO3+",
+    "reactants": {
+      "Sr++": 1,
+      "HCO3-": 1
+    },
+    "logK": 1.509,
+    "delta_h": 10.430917,
+    "Analytical": [
+      104.6391,
+      0.04739549,
+      -5151.79,
+      -38.92561,
+      563713.9,
+      0
+    ],
+    "enthalpy": null
+  },
+  {
+    "product": "SrOH+",
+    "reactants": {
+      "Sr++": 1,
+      "OH-": 1
+    },
+    "logK": -12.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "SrSO4",
+    "reactants": {
+      "Sr++": 1,
+      "SO4--": 1
+    },
+    "logK": 2.29,
+    "delta_h": 8.716878,
+    "enthalpy": null
+  },
+  {
+    "product": "Zn(CN)2",
+    "reactants": {
+      "Zn++": 1,
+      "CN-": 2
+    },
+    "logK": -16.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Zn(CN)3-",
+    "reactants": {
+      "Zn++": 1,
+      "CN-": 3
+    },
+    "logK": -19.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Zn(CN)4-2",
+    "reactants": {
+      "Zn++": 1,
+      "CN-": 4
+    },
+    "logK": -21.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Zn(OH)2",
+    "reactants": {
+      "Zn++": 1,
+      "H2O": 2
+    },
+    "logK": -15.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Zn(OH)3-",
+    "reactants": {
+      "Zn++": 1,
+      "H2O": 3
+    },
+    "logK": -28.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "Zn++",
+    "reactants": {
+      "Zn++": 1
+    },
+    "logK": 0.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "ZnCO3",
+    "reactants": {
+      "Zn++": 1,
+      "CO3--": 1
+    },
+    "logK": -5.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "ZnCl+",
+    "reactants": {
+      "Zn++": 1,
+      "Cl-": 1
+    },
+    "logK": -0.2,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "ZnCl2",
+    "reactants": {
+      "Zn++": 1,
+      "Cl-": 2
+    },
+    "logK": -0.5,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "ZnHCO3+",
+    "reactants": {
+      "Zn++": 1,
+      "HCO3-": 1
+    },
+    "logK": -1.0,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "ZnOH+",
+    "reactants": {
+      "Zn++": 1,
+      "H2O": 1
+    },
+    "logK": -8.96,
+    "delta_h": null,
+    "enthalpy": null
+  },
+  {
+    "product": "ZnSO4",
+    "reactants": {
+      "Zn++": 1,
+      "SO4--": 1
+    },
+    "logK": -2.0,
+    "delta_h": null,
+    "enthalpy": null
+  }
+]
+ 

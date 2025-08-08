@@ -1,0 +1,872 @@
+[
+  {
+    "reactants": {
+      "Ca++": 1,
+      "CO3--": 1
+    },
+    "product": "Calcite",
+    "formula": "CaCO3",
+    "logK_25C": -8.48,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -9.61708,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "CO3--": 1
+    },
+    "product": "Aragonite",
+    "formula": "CaCO3",
+    "logK_25C": -8.22,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -2.589,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "CO3--": 1
+    },
+    "product": "Vaterite",
+    "formula": "CaCO3",
+    "logK_25C": -7.91,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -3.2,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "SO4--": 1,
+      "H2O": 2
+    },
+    "product": "Gypsum",
+    "formula": "CaSO4·2H2O",
+    "logK_25C": -4.58,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -5.54631,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "HPO4--": 1,
+      "H2O": 2
+    },
+    "product": "Brushite",
+    "formula": "CaHPO4·2H2O",
+    "logK_25C": -2.739,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": 13.81644,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Ca++": 3,
+      "PO4---": 2
+    },
+    "product": "TCP-TriCalciumPhosphate",
+    "formula": "Ca3(PO4)2",
+    "logK_25C": -10.6,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -4100.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3, dissolution enthalpy"
+  },
+  {
+    "reactants": {
+      "Ca++": 5,
+      "PO4---": 3,
+      "OH-": 1
+    },
+    "product": "HydroxiApitite",
+    "formula": "Ca5(PO4)3OH",
+    "logK_25C": -3.421,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -151.37,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Ca++": 5,
+      "PO4---": 3,
+      "F-": 1
+    },
+    "product": "FluoroApitite",
+    "formula": "Ca5(PO4)3F",
+    "logK_25C": 17.2496,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": 19.63609,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "SO3--": 1
+    },
+    "product": "Calcium Sulfite",
+    "formula": "CaSO3",
+    "logK_25C": -4.5,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -635.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "Estimated from literature"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "F-": 2
+    },
+    "product": "Calcium Fluoride",
+    "formula": "CaF2",
+    "logK_25C": -10.6,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1215.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "CO3--": 1
+    },
+    "product": "Magnesite",
+    "formula": "MgCO3",
+    "logK_25C": -7.54,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -18.1,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "SO4--": 1,
+      "H2O": 7
+    },
+    "product": "Epsomite",
+    "formula": "MgSO4·7H2O",
+    "logK_25C": -4.58,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -21.8,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "OH-": 2
+    },
+    "product": "Brucite",
+    "formula": "Mg(OH)2",
+    "logK_25C": -11.25,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -17.7,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "F-": 2
+    },
+    "product": "MgF2",
+    "formula": "MgF2",
+    "logK_25C": -10.6,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1124.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "OH-": 3
+    },
+    "product": "Gibbsite",
+    "formula": "Al(OH)3",
+    "logK_25C": -33.5,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1277.0,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "F-": 3
+    },
+    "product": "AlF3",
+    "formula": "AlF3",
+    "logK_25C": -18.7,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1510.0,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "PO4---": 1
+    },
+    "product": "Variscite",
+    "formula": "AlPO4",
+    "logK_25C": -21.5,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1737.0,
+    "enthalpy_units": "kJ/mol"
+  },
+  {
+    "reactants": {
+      "Na+": 1,
+      "Cl-": 1
+    },
+    "product": "Halite",
+    "formula": "NaCl",
+    "logK_25C": 1.58,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -411.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Na+": 2,
+      "SO4--": 1,
+      "H2O": 10
+    },
+    "product": "Mirabilite",
+    "formula": "Na2SO4·10H2O",
+    "logK_25C": -2.1,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -3770.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Na+": 2,
+      "CO3--": 1,
+      "H2O": 2
+    },
+    "product": "Natron",
+    "formula": "Na2CO3·2H2O",
+    "logK_25C": 2.1,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1380.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Na+": 2,
+      "CO3--": 1
+    },
+    "product": "Nahcolite",
+    "formula": "NaHCO3",
+    "logK_25C": 0.18,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -947.7,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Na+": 6,
+      "CO3--": 1,
+      "SO4--": 2
+    },
+    "product": "Burkeite",
+    "formula": "Na6CO3(SO4)2",
+    "logK_25C": 2.1,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -4000.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "Estimated, literature"
+  },
+  {
+    "reactants": {
+      "Fe+++": 1,
+      "OH-": 3
+    },
+    "product": "Fe(OH)3",
+    "formula": "Fe(OH)3",
+    "logK_25C": -38.5,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -699.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Fe+++": 1,
+      "F-": 3
+    },
+    "product": "FeF3",
+    "formula": "FeF3",
+    "logK_25C": -18.7,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1120.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Fe+++": 1,
+      "PO4---": 1
+    },
+    "product": "FePO4",
+    "formula": "FePO4",
+    "logK_25C": -21.5,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1497.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Fe++": 1,
+      "OH-": 2
+    },
+    "product": "Fe(OH)2",
+    "formula": "Fe(OH)2",
+    "logK_25C": -11.25,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -572.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Fe++": 3,
+      "PO4---": 2
+    },
+    "product": "Vivianite",
+    "formula": "Fe3(PO4)2·8H2O",
+    "logK_25C": -36.0,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -3700.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Ba++": 1,
+      "SO4--": 1
+    },
+    "product": "BaSO4",
+    "formula": "BaSO4",
+    "logK_25C": -9.97,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1465.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "Sr++": 1,
+      "SO4--": 1
+    },
+    "product": "SrSO4",
+    "formula": "SrSO4",
+    "logK_25C": -6.63,
+    "logK_units": "mol/L",
+    "delta_h_kjmol": -1317.0,
+    "enthalpy_units": "kJ/mol",
+    "enthalpy_source": "PHREEQC v3"
+  },
+  {
+    "reactants": {
+      "K+": 1,
+      "Cl-": 1
+    },
+    "product": "Sylvite",
+    "formula": "KCl",
+    "logK_25C": 0.86,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "K+": 2,
+      "SO4--": 1
+    },
+    "product": "Arcanite",
+    "formula": "K2SO4",
+    "logK_25C": -1.85,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "K+": 2,
+      "CO3--": 1
+    },
+    "product": "Potassium Carbonate",
+    "formula": "K2CO3",
+    "logK_25C": -8.48,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "K+": 1,
+      "HCO3-": 1
+    },
+    "product": "Potassium Bicarbonate",
+    "formula": "KHCO3",
+    "logK_25C": -1.12,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "K+": 1,
+      "HPO4--": 1
+    },
+    "product": "Potassium Hydrogen Phosphate",
+    "formula": "KHPO4",
+    "logK_25C": -2.59,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "K+": 1,
+      "H2PO4-": 1
+    },
+    "product": "Potassium Dihydrogen Phosphate",
+    "formula": "KH2PO4",
+    "logK_25C": -1.52,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "NH4+": 1,
+      "Cl-": 1
+    },
+    "product": "Sal Ammoniac",
+    "formula": "NH4Cl",
+    "logK_25C": 1.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "NH4+": 1,
+      "HCO3-": 1
+    },
+    "product": "Ammonium Bicarbonate",
+    "formula": "NH4HCO3",
+    "logK_25C": -0.5,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "NH4+": 1,
+      "SO4--": 1
+    },
+    "product": "Mascagnite",
+    "formula": "(NH4)2SO4",
+    "logK_25C": -1.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "NH4+": 1,
+      "H2PO4-": 1
+    },
+    "product": "Ammonium Dihydrogen Phosphate",
+    "formula": "NH4H2PO4",
+    "logK_25C": -1.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "H4SiO4": 1
+    },
+    "product": "Quartz",
+    "formula": "SiO2",
+    "logK_25C": -3.98,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "H4SiO4": 1
+    },
+    "product": "Amorphous Silica",
+    "formula": "SiO2",
+    "logK_25C": -2.71,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "H4SiO4": 1,
+      "H2O": 2
+    },
+    "product": "Talc",
+    "formula": "Mg3Si4O10(OH)2",
+    "logK_25C": -27.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "H4SiO4": 1,
+      "H2O": 1
+    },
+    "product": "Serpentine",
+    "formula": "Mg3Si2O5(OH)4",
+    "logK_25C": -25.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "H4SiO4": 1,
+      "H2O": 3
+    },
+    "product": "Sepiolite",
+    "formula": "Mg4Si6O15(OH)2·6H2O",
+    "logK_25C": -35.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "H4SiO4": 1,
+      "H2O": 1
+    },
+    "product": "Wollastonite",
+    "formula": "CaSiO3",
+    "logK_25C": -22.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Fe++": 1,
+      "H4SiO4": 1,
+      "H2O": 1
+    },
+    "product": "Fayalite",
+    "formula": "Fe2SiO4",
+    "logK_25C": -25.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "H4SiO4": 1,
+      "H2O": 1
+    },
+    "product": "Kaolinite",
+    "formula": "Al2Si2O5(OH)4",
+    "logK_25C": -37.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "H4SiO4": 1,
+      "H2O": 3
+    },
+    "product": "Boehmite",
+    "formula": "AlO(OH)",
+    "logK_25C": -40.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "H4SiO4": 1,
+      "H2O": 4
+    },
+    "product": "Muscovite",
+    "formula": "KAl3Si3O10(OH)2",
+    "logK_25C": -85.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "H4SiO4": 1,
+      "H2O": 3
+    },
+    "product": "Illite",
+    "formula": "K0.6Al2.3Si3.5O10(OH)2",
+    "logK_25C": -75.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Al+++": 1,
+      "H4SiO4": 1,
+      "H2O": 2
+    },
+    "product": "Montmorillonite",
+    "formula": "Na0.33Al2.33Si3.67O10(OH)2",
+    "logK_25C": -65.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Fe+++": 1,
+      "H4SiO4": 1,
+      "H2O": 3
+    },
+    "product": "Glauconite",
+    "formula": "K0.6Fe1.5Al0.5Si3.5O10(OH)2",
+    "logK_25C": -70.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Fe++": 1,
+      "H4SiO4": 1,
+      "H2O": 2
+    },
+    "product": "Chamosite",
+    "formula": "Fe2Al2Si2O8(OH)4",
+    "logK_25C": -45.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "H4SiO4": 1,
+      "H2O": 3
+    },
+    "product": "Chlorite",
+    "formula": "Mg5Al2Si3O10(OH)8",
+    "logK_25C": -55.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "H4SiO4": 1,
+      "H2O": 2
+    },
+    "product": "Anorthite",
+    "formula": "CaAl2Si2O8",
+    "logK_25C": -30.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Na+": 1,
+      "H4SiO4": 1,
+      "H2O": 1
+    },
+    "product": "Albite",
+    "formula": "NaAlSi3O8",
+    "logK_25C": -18.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "K+": 1,
+      "H4SiO4": 1,
+      "H2O": 1
+    },
+    "product": "Microcline",
+    "formula": "KAlSi3O8",
+    "logK_25C": -20.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "H3BO3": 1
+    },
+    "product": "Boric Acid",
+    "formula": "H3BO3",
+    "logK_25C": -0.5,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Na+": 1,
+      "H3BO3": 1,
+      "H2O": 4
+    },
+    "product": "Borax",
+    "formula": "Na2B4O7·10H2O",
+    "logK_25C": -2.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ca++": 1,
+      "H3BO3": 1,
+      "H2O": 2
+    },
+    "product": "Colemanite",
+    "formula": "Ca2B6O11·5H2O",
+    "logK_25C": -15.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Mg++": 1,
+      "H3BO3": 1,
+      "H2O": 3
+    },
+    "product": "Boracite",
+    "formula": "Mg3B7O13Cl",
+    "logK_25C": -25.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ag+": 1,
+      "CN-": 1
+    },
+    "product": "Silver Cyanide",
+    "formula": "AgCN",
+    "logK_25C": -15.9,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Au+": 1,
+      "CN-": 1
+    },
+    "product": "Gold Cyanide",
+    "formula": "AuCN",
+    "logK_25C": -38.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Fe++": 1,
+      "CN-": 2
+    },
+    "product": "Iron(II) Cyanide",
+    "formula": "Fe(CN)2",
+    "logK_25C": -15.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Fe+++": 1,
+      "CN-": 3
+    },
+    "product": "Iron(III) Cyanide",
+    "formula": "Fe(CN)3",
+    "logK_25C": -25.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Cu++": 1,
+      "CN-": 2
+    },
+    "product": "Copper(II) Cyanide",
+    "formula": "Cu(CN)2",
+    "logK_25C": -16.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Zn++": 1,
+      "CN-": 2
+    },
+    "product": "Zinc Cyanide",
+    "formula": "Zn(CN)2",
+    "logK_25C": -16.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ni++": 1,
+      "CN-": 2
+    },
+    "product": "Nickel Cyanide",
+    "formula": "Ni(CN)2",
+    "logK_25C": -15.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Co++": 1,
+      "CN-": 2
+    },
+    "product": "Cobalt Cyanide",
+    "formula": "Co(CN)2",
+    "logK_25C": -15.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Cd++": 1,
+      "CN-": 2
+    },
+    "product": "Cadmium Cyanide",
+    "formula": "Cd(CN)2",
+    "logK_25C": -16.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Pb++": 1,
+      "CN-": 2
+    },
+    "product": "Lead Cyanide",
+    "formula": "Pb(CN)2",
+    "logK_25C": -15.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Hg++": 1,
+      "CN-": 2
+    },
+    "product": "Mercury Cyanide",
+    "formula": "Hg(CN)2",
+    "logK_25C": -40.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Na+": 1,
+      "CN-": 1
+    },
+    "product": "Sodium Cyanide",
+    "formula": "NaCN",
+    "logK_25C": 1.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "K+": 1,
+      "CN-": 1
+    },
+    "product": "Potassium Cyanide",
+    "formula": "KCN",
+    "logK_25C": 1.0,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ba++": 1,
+      "SO4--": 1
+    },
+    "product": "Barite",
+    "formula": "BaSO4",
+    "logK_25C": -9.97,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ca++": 5,
+      "PO4---": 3,
+      "F-": 1
+    },
+    "product": "Fluorapatite",
+    "formula": "Ca5(PO4)3F",
+    "logK_25C": -60.4,
+    "logK_units": "mol/L"
+  },
+  {
+    "reactants": {
+      "Ca++": 5,
+      "PO4---": 3,
+      "OH-": 1
+    },
+    "product": "Hydroxyapatite",
+    "formula": "Ca5(PO4)3OH",
+    "logK_25C": -58.4,
+    "logK_units": "mol/L"
+  }
+]

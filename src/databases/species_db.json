@@ -1,0 +1,2168 @@
+{
+  "_meta": {
+    "description": "Species database with physical and thermodynamic properties. Molar masses are in g/mol. Charge is dimensionless. Parameter 'a' is in Angstroms. b_dot is dimensionless. Bromley B_i values are dimensionless, temperature coefficients are in 1/K. All parameters are for 25°C unless specified.",
+    "last_updated": "2024-06-10"
+  },
+  "Na+": {
+    "charge": 1,
+    "molar_mass": 22.99, 
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0574,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "K+": {
+    "charge": 1,
+    "molar_mass": 39.098,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0483,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Ca++": {
+    "charge": 2,
+    "molar_mass": 40.078,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3159,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Mg++": {
+    "charge": 2,
+    "molar_mass": 24.305,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Ba++": {
+    "charge": 2,
+    "molar_mass": 137.327,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2213,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Sr++": {
+    "charge": 2,
+    "molar_mass": 87.62,
+    "a": 5.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2387,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Fe++": {
+    "charge": 2,
+    "molar_mass": 55.845,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Fe+++": {
+    "charge": 3,
+    "molar_mass": 55.845,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Al+++": {
+    "charge": 3,
+    "molar_mass": 26.982,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "NH4+": {
+    "charge": 1,
+    "molar_mass": 18.038,
+    "a": 2.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0615,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Mn++": {
+    "charge": 2,
+    "molar_mass": 54.938,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Cu++": {
+    "charge": 2,
+    "molar_mass": 63.546,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Zn++": {
+    "charge": 2,
+    "molar_mass": 65.38,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Pb++": {
+    "charge": 2,
+    "molar_mass": 207.2,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Cd++": {
+    "charge": 2,
+    "molar_mass": 112.411,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Ni++": {
+    "charge": 2,
+    "molar_mass": 58.693,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Co++": {
+    "charge": 2,
+    "molar_mass": 58.933,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Cr+++": {
+    "charge": 3,
+    "molar_mass": 51.996,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Ag+": {
+    "charge": 1,
+    "molar_mass": 107.868,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0574,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Au+": {
+    "charge": 1,
+    "molar_mass": 196.967,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0574,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Hg++": {
+    "charge": 2,
+    "molar_mass": 200.59,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3521,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "V+++": {
+    "charge": 3,
+    "molar_mass": 50.942,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Ti+++": {
+    "charge": 3,
+    "molar_mass": 47.867,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Sc+++": {
+    "charge": 3,
+    "molar_mass": 44.956,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Y+++": {
+    "charge": 3,
+    "molar_mass": 88.906,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "La+++": {
+    "charge": 3,
+    "molar_mass": 138.905,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Ce+++": {
+    "charge": 3,
+    "molar_mass": 140.116,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Pr+++": {
+    "charge": 3,
+    "molar_mass": 140.908,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Nd+++": {
+    "charge": 3,
+    "molar_mass": 144.242,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Sm+++": {
+    "charge": 3,
+    "molar_mass": 150.36,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Eu+++": {
+    "charge": 3,
+    "molar_mass": 151.964,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Gd+++": {
+    "charge": 3,
+    "molar_mass": 157.25,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Tb+++": {
+    "charge": 3,
+    "molar_mass": 158.925,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Dy+++": {
+    "charge": 3,
+    "molar_mass": 162.5,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Ho+++": {
+    "charge": 3,
+    "molar_mass": 164.93,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Er+++": {
+    "charge": 3,
+    "molar_mass": 167.259,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Tm+++": {
+    "charge": 3,
+    "molar_mass": 168.934,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Yb+++": {
+    "charge": 3,
+    "molar_mass": 173.054,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Lu+++": {
+    "charge": 3,
+    "molar_mass": 174.967,
+    "a": 9.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 1.6180,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Th++++": {
+    "charge": 4,
+    "molar_mass": 232.038,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "U++++": {
+    "charge": 4,
+    "molar_mass": 238.029,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Pu++++": {
+    "charge": 4,
+    "molar_mass": 244.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Am++++": {
+    "charge": 4,
+    "molar_mass": 243.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Cm++++": {
+    "charge": 4,
+    "molar_mass": 247.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Bk++++": {
+    "charge": 4,
+    "molar_mass": 247.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Cf++++": {
+    "charge": 4,
+    "molar_mass": 251.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Es++++": {
+    "charge": 4,
+    "molar_mass": 252.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Fm++++": {
+    "charge": 4,
+    "molar_mass": 257.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Md++++": {
+    "charge": 4,
+    "molar_mass": 258.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "No++++": {
+    "charge": 4,
+    "molar_mass": 259.0,
+    "a": 11.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 3.0,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Lr++++": {
+    "charge": 4,
+    "molar_mass": 262.0,
+    "a": 11.0
+  },
+  "Rf++++": {
+    "charge": 4,
+    "molar_mass": 261.0,
+    "a": 11.0
+  },
+  "Db++++": {
+    "charge": 4,
+    "molar_mass": 262.0,
+    "a": 11.0
+  },
+  "Sg++++": {
+    "charge": 4,
+    "molar_mass": 266.0,
+    "a": 11.0
+  },
+  "Bh++++": {
+    "charge": 4,
+    "molar_mass": 264.0,
+    "a": 11.0
+  },
+  "Hs++++": {
+    "charge": 4,
+    "molar_mass": 277.0,
+    "a": 11.0
+  },
+  "Mt++++": {
+    "charge": 4,
+    "molar_mass": 268.0,
+    "a": 11.0
+  },
+  "Ds++++": {
+    "charge": 4,
+    "molar_mass": 281.0,
+    "a": 11.0
+  },
+  "Rg++++": {
+    "charge": 4,
+    "molar_mass": 272.0,
+    "a": 11.0
+  },
+  "Cn++++": {
+    "charge": 4,
+    "molar_mass": 285.0,
+    "a": 11.0
+  },
+  "Nh++++": {
+    "charge": 4,
+    "molar_mass": 286.0,
+    "a": 11.0
+  },
+  "Fl++++": {
+    "charge": 4,
+    "molar_mass": 289.0,
+    "a": 11.0
+  },
+  "Mc++++": {
+    "charge": 4,
+    "molar_mass": 290.0,
+    "a": 11.0
+  },
+  "Lv++++": {
+    "charge": 4,
+    "molar_mass": 293.0,
+    "a": 11.0
+  },
+  "Ts++++": {
+    "charge": 4,
+    "molar_mass": 294.0,
+    "a": 11.0
+  },
+  "Og++++": {
+    "charge": 4,
+    "molar_mass": 294.0,
+    "a": 11.0
+  },
+  "Cl-": {
+    "charge": -1,
+    "molar_mass": 35.453,
+    "a": 3.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "F-": {
+    "charge": -1,
+    "molar_mass": 18.998,
+    "a": 3.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2294,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "Br-": {
+    "charge": -1,
+    "molar_mass": 79.904,
+    "a": 3.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0976,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "I-": {
+    "charge": -1,
+    "molar_mass": 126.904,
+    "a": 3.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0734,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "OH-": {
+    "charge": -1,
+    "molar_mass": 17.007,
+    "a": 3.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2294,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "NH3": {
+    "charge": 0,
+    "molar_mass": 17.031,
+    "a": 2.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "H4SiO4": {
+    "charge": 0,
+    "molar_mass": 96.115,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "H3SiO4-": {
+    "charge": -1,
+    "molar_mass": 95.107,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H2SiO4--": {
+    "charge": -2,
+    "molar_mass": 94.099,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2213,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "HCO3-": {
+    "charge": -1,
+    "molar_mass": 61.017,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H2PO4-": {
+    "charge": -1,
+    "molar_mass": 96.987,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "HSO4-": {
+    "charge": -1,
+    "molar_mass": 97.072,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "SO4--": {
+    "charge": -2,
+    "molar_mass": 96.06,
+    "a": 5.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2213,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "HS-": {
+    "charge": -1,
+    "molar_mass": 33.074,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H2AsO4-": {
+    "charge": -1,
+    "molar_mass": 139.943,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H2AsO3-": {
+    "charge": -1,
+    "molar_mass": 123.929,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H2BO3-": {
+    "charge": -1,
+    "molar_mass": 61.833,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H3BO3": {
+    "charge": 0,
+    "molar_mass": 61.833,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "B(OH)4-": {
+    "charge": -1,
+    "molar_mass": 78.833,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "CN-": {
+    "charge": -1,
+    "molar_mass": 26.018,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "HCN": {
+    "charge": 0,
+    "molar_mass": 27.026,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "NO2-": {
+    "charge": -1,
+    "molar_mass": 46.006,
+    "a": 3.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "NO3-": {
+    "charge": -1,
+    "molar_mass": 62.005,
+    "a": 3.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "SCN-": {
+    "charge": -1,
+    "molar_mass": 58.082,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "CO3--": {
+    "charge": -2,
+    "molar_mass": 60.009,
+    "a": 5.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2213,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "PO4---": {
+    "charge": -3,
+    "molar_mass": 94.971,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.3159,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "HPO4--": {
+    "charge": -2,
+    "molar_mass": 95.979,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2213,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H2S": {
+    "charge": 0,
+    "molar_mass": 34.082,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "S--": {
+    "charge": -2,
+    "molar_mass": 32.065,
+    "a": 5.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2213,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H3PO4": {
+    "charge": 0,
+    "molar_mass": 97.995,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "H2SO3": {
+    "charge": 0,
+    "molar_mass": 82.079,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "HSO3-": {
+    "charge": -1,
+    "molar_mass": 81.071,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "SO3--": {
+    "charge": -2,
+    "molar_mass": 80.063,
+    "a": 6.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.2213,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "H2SO4": {
+    "charge": 0,
+    "molar_mass": 98.079,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "HOCN": {
+    "charge": 0,
+    "molar_mass": 43.025,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "OCN-": {
+    "charge": -1,
+    "molar_mass": 42.017,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "CNO-": {
+    "charge": -1,
+    "molar_mass": 42.017,
+    "a": 4.0,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.1464,
+      "temperature_coeff": 0.0002
+    }
+  },
+  "KCO3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(SO4)2-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaHSO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeH2PO4++": {
+    "charge": 2,
+    "molar_mass": 60.0,
+    "a": 6.0,
+    "b_dot": 0.041
+  },
+  "NaHPO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NiOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe2H3SiO4+++": {
+    "charge": 5,
+    "molar_mass": 60.0,
+    "a": 9.0,
+    "b_dot": 0.041
+  },
+  "ZnHCO3+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeF4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeOH2+": {
+    "charge": 2,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Co(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CoOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "SrOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4CO3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "HgCl3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(CN)6-4": {
+    "charge": -4,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BF2(OH)2- + H2O": {
+    "charge": -1,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Ni(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlHPO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeHPO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "PbOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "SrHCO3+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BaOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaHCO3+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Ag(CN)2-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NiCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cd(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CO2 + H2O": {
+    "charge": 0,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeSO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FePO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cu(CN)2-": {
+    "charge": 0,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaF+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgH2PO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CuHCO3+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cu(CN)4-3": {
+    "charge": -2,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "KSO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BF4- + 3 H2O": {
+    "charge": -1,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CoCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BaHCO3+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4SO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaPO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Zn(CN)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "HgOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cu(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Zn(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Ca3(PO4)2": {
+    "charge": 0,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgF+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CuCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlSO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CuOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaH3SiO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgB(OH)4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BaH3SiO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4HPO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "ZnOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Hg(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cu(CN)3-2": {
+    "charge": -1,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaH2PO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CdOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "H2O": {
+    "charge": 0,
+    "molar_mass": 18.015,
+    "a": 2.5,
+    "b_dot": 0.041,
+    "bromley": {
+      "B_i": 0.0,
+      "temperature_coeff": 0.0
+    }
+  },
+  "Co(CN)6-3": {
+    "charge": -4,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CdCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaB(OH)4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgHCO3+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgPO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Al(OH)2+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeF+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgH3SiO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BF3OH- + 2 H2O": {
+    "charge": -1,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeH2PO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Ag(OH)2-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlOH2+": {
+    "charge": 2,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Al(SO4)2-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeHSO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "KHPO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Ni(CN)4-2": {
+    "charge": -2,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Al(OH)4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeF2+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaSO4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeHCO3+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Zn(CN)4-2": {
+    "charge": -2,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cd(CN)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeH3SiO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "H2BO3- + H+": {
+    "charge": 0,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlFeH3SiO4+++": {
+    "charge": 5,
+    "molar_mass": 60.0,
+    "a": 9.0,
+    "b_dot": 0.041
+  },
+  "AlF2+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlH2SiO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "HgCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeB(OH)4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Pb(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlH2PO4++": {
+    "charge": 2,
+    "molar_mass": 60.0,
+    "a": 6.0,
+    "b_dot": 0.041
+  },
+  "FeB(OH)4++": {
+    "charge": 2,
+    "molar_mass": 60.0,
+    "a": 6.0,
+    "b_dot": 0.041
+  },
+  "SrH3SiO4+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cd(CN)4-2": {
+    "charge": -2,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "PbCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaCO3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Au(CN)2-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "H+": {
+    "charge": 1,
+    "molar_mass": 1.008,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgOH+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlF4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Al2H3SiO4+++": {
+    "charge": 5,
+    "molar_mass": 60.0,
+    "a": 9.0,
+    "b_dot": 0.041
+  },
+  "AgCl2-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "HgCl4-2": {
+    "charge": -2,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "OH- + H+": {
+    "charge": 0,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlCl2+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "ZnCl+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(CN)6-3": {
+    "charge": -3,
+    "molar_mass": 50.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlB(OH)4++": {
+    "charge": 2,
+    "molar_mass": 60.0,
+    "a": 6.0,
+    "b_dot": 0.041
+  },
+  "Fe(OH)4-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeCl2+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(OH)2+": {
+    "charge": 1,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(HS)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BF(OH)3-": {
+    "charge": -1,
+    "molar_mass": 60.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlH3SiO4++": {
+    "charge": 2,
+    "molar_mass": 60.0,
+    "a": 6.0,
+    "b_dot": 0.041
+  },
+  "KOH": {
+    "charge": 0,
+    "molar_mass": 56.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "KHCO3": {
+    "charge": 0,
+    "molar_mass": 100.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NiCO3": {
+    "charge": 0,
+    "molar_mass": 118.7,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(HS)2": {
+    "charge": 0,
+    "molar_mass": 121.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaF": {
+    "charge": 0,
+    "molar_mass": 42.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "ZnCO3": {
+    "charge": 0,
+    "molar_mass": 125.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlPO4": {
+    "charge": 0,
+    "molar_mass": 122.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "KH3SiO4": {
+    "charge": 0,
+    "molar_mass": 132.2,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaHPO4": {
+    "charge": 0,
+    "molar_mass": 136.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4OH": {
+    "charge": 0,
+    "molar_mass": 35.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CdCO3": {
+    "charge": 0,
+    "molar_mass": 172.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeH2SiO4": {
+    "charge": 1,
+    "molar_mass": 147.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Hg(OH)2": {
+    "charge": 0,
+    "molar_mass": 234.6,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeF3": {
+    "charge": 0,
+    "molar_mass": 112.8,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaH2SiO4": {
+    "charge": 1,
+    "molar_mass": 132.2,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AgCl": {
+    "charge": 0,
+    "molar_mass": 143.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FePO4": {
+    "charge": 0,
+    "molar_mass": 150.8,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeSO4": {
+    "charge": 0,
+    "molar_mass": 152.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cd(CN)2": {
+    "charge": 0,
+    "molar_mass": 164.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "SrCO3": {
+    "charge": 0,
+    "molar_mass": 147.6,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "ZnCl2": {
+    "charge": 0,
+    "molar_mass": 136.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeCl3": {
+    "charge": 0,
+    "molar_mass": 162.2,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CuCl2": {
+    "charge": 0,
+    "molar_mass": 134.5,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "PbCl2": {
+    "charge": 0,
+    "molar_mass": 278.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "KH2PO4": {
+    "charge": 0,
+    "molar_mass": 136.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaB(OH)4": {
+    "charge": 0,
+    "molar_mass": 101.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Ni(OH)2": {
+    "charge": 0,
+    "molar_mass": 92.7,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Ca(OH)2": {
+    "charge": 0,
+    "molar_mass": 74.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "HgCl2": {
+    "charge": 0,
+    "molar_mass": 271.5,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgCl2": {
+    "charge": 0,
+    "molar_mass": 95.2,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(OH)3": {
+    "charge": 0,
+    "molar_mass": 106.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CoCO3": {
+    "charge": 0,
+    "molar_mass": 118.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgSO4": {
+    "charge": 0,
+    "molar_mass": 120.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlCl3": {
+    "charge": 0,
+    "molar_mass": 133.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CdCl2": {
+    "charge": 0,
+    "molar_mass": 183.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Mg(OH)2": {
+    "charge": 0,
+    "molar_mass": 58.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgF2": {
+    "charge": 0,
+    "molar_mass": 62.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NiSO4": {
+    "charge": 0,
+    "molar_mass": 154.8,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AgOH": {
+    "charge": 0,
+    "molar_mass": 124.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "KB(OH)4": {
+    "charge": 0,
+    "molar_mass": 118.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaOH": {
+    "charge": 0,
+    "molar_mass": 40.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "AlF3": {
+    "charge": 0,
+    "molar_mass": 84.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Zn(CN)2": {
+    "charge": 0,
+    "molar_mass": 117.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BaCO3": {
+    "charge": 0,
+    "molar_mass": 197.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "ZnSO4": {
+    "charge": 0,
+    "molar_mass": 161.5,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaF2": {
+    "charge": 0,
+    "molar_mass": 78.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaH2PO4": {
+    "charge": 0,
+    "molar_mass": 120.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cd(OH)2": {
+    "charge": 0,
+    "molar_mass": 146.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "KCl": {
+    "charge": 0,
+    "molar_mass": 74.6,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgHPO4": {
+    "charge": 0,
+    "molar_mass": 120.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4H2PO4": {
+    "charge": 0,
+    "molar_mass": 115.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "PbSO4": {
+    "charge": 0,
+    "molar_mass": 303.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4HCO3": {
+    "charge": 0,
+    "molar_mass": 79.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeHPO4": {
+    "charge": 0,
+    "molar_mass": 151.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Cu(OH)2": {
+    "charge": 0,
+    "molar_mass": 97.6,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaCl2": {
+    "charge": 0,
+    "molar_mass": 111.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaH3SiO4": {
+    "charge": 0,
+    "molar_mass": 116.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgH2SiO4": {
+    "charge": 1,
+    "molar_mass": 120.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BaSO4": {
+    "charge": 0,
+    "molar_mass": 233.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4F": {
+    "charge": 0,
+    "molar_mass": 37.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "SrSO4": {
+    "charge": 0,
+    "molar_mass": 183.7,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeCO3": {
+    "charge": 0,
+    "molar_mass": 115.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CuSO4": {
+    "charge": 0,
+    "molar_mass": 159.6,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaSO4": {
+    "charge": 0,
+    "molar_mass": 136.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Al(OH)3": {
+    "charge": 0,
+    "molar_mass": 78.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NH4Cl": {
+    "charge": 0,
+    "molar_mass": 53.5,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Co(OH)2": {
+    "charge": 0,
+    "molar_mass": 92.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CaCO3": {
+    "charge": 0,
+    "molar_mass": 100.1,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Fe(OH)2": {
+    "charge": 0,
+    "molar_mass": 89.9,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CdSO4": {
+    "charge": 0,
+    "molar_mass": 208.5,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "PbCO3": {
+    "charge": 0,
+    "molar_mass": 267.2,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaHCO3": {
+    "charge": 0,
+    "molar_mass": 84.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CoSO4": {
+    "charge": 0,
+    "molar_mass": 155.0,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "FeF2": {
+    "charge": 0,
+    "molar_mass": 93.8,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Pb(OH)2": {
+    "charge": 0,
+    "molar_mass": 241.2,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "Zn(OH)2": {
+    "charge": 0,
+    "molar_mass": 99.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "NaCl": {
+    "charge": 0,
+    "molar_mass": 58.4,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "MgCO3": {
+    "charge": 0,
+    "molar_mass": 84.3,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "CuCO3": {
+    "charge": 0,
+    "molar_mass": 123.6,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BF2(OH)2-": {
+    "charge": -1,
+    "molar_mass": 83.8,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BF3OH-": {
+    "charge": -1,
+    "molar_mass": 85.8,
+    "a": 4.0,
+    "b_dot": 0.041
+  },
+  "BF4-": {
+    "charge": -1,
+    "molar_mass": 86.8,
+    "a": 4.0,
+    "b_dot": 0.041
+  }
+}

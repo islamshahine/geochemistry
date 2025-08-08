@@ -1,0 +1,247 @@
+{
+  "_meta": {
+    "description": "Bromley activity coefficient parameters. B_ij values are dimensionless. Temperature coefficients are in 1/K. All parameters are for 25°C unless specified.",
+    "last_updated": "2024-06-10"
+  },
+  "ion_pairs": {
+    "Na+_Cl-": {
+      "B_ij": 0.0574,
+      "temperature_coeff": 0.0002,
+      "description": "Sodium chloride"
+    },
+    "Na+_SO4--": {
+      "B_ij": 0.0854,
+      "temperature_coeff": 0.0002,
+      "description": "Sodium sulfate"
+    },
+    "Na+_CO3--": {
+      "B_ij": 0.0854,
+      "temperature_coeff": 0.0002,
+      "description": "Sodium carbonate"
+    },
+    "Na+_PO4---": {
+      "B_ij": 0.1134,
+      "temperature_coeff": 0.0002,
+      "description": "Sodium phosphate"
+    },
+    "Na+_F-": {
+      "B_ij": 0.0854,
+      "temperature_coeff": 0.0002,
+      "description": "Sodium fluoride"
+    },
+    "K+_Cl-": {
+      "B_ij": 0.0483,
+      "temperature_coeff": 0.0002,
+      "description": "Potassium chloride"
+    },
+    "K+_SO4--": {
+      "B_ij": 0.0763,
+      "temperature_coeff": 0.0002,
+      "description": "Potassium sulfate"
+    },
+    "K+_CO3--": {
+      "B_ij": 0.0763,
+      "temperature_coeff": 0.0002,
+      "description": "Potassium carbonate"
+    },
+    "K+_PO4---": {
+      "B_ij": 0.1043,
+      "temperature_coeff": 0.0002,
+      "description": "Potassium phosphate"
+    },
+    "K+_F-": {
+      "B_ij": 0.0763,
+      "temperature_coeff": 0.0002,
+      "description": "Potassium fluoride"
+    },
+    "Ca++_Cl-": {
+      "B_ij": 0.3159,
+      "temperature_coeff": 0.0002,
+      "description": "Calcium chloride"
+    },
+    "Ca++_SO4--": {
+      "B_ij": 0.3439,
+      "temperature_coeff": 0.0002,
+      "description": "Calcium sulfate"
+    },
+    "Ca++_CO3--": {
+      "B_ij": 0.3439,
+      "temperature_coeff": 0.0002,
+      "description": "Calcium carbonate"
+    },
+    "Ca++_PO4---": {
+      "B_ij": 0.3719,
+      "temperature_coeff": 0.0002,
+      "description": "Calcium phosphate"
+    },
+    "Ca++_F-": {
+      "B_ij": 0.3439,
+      "temperature_coeff": 0.0002,
+      "description": "Calcium fluoride"
+    },
+    "Mg++_Cl-": {
+      "B_ij": 0.3521,
+      "temperature_coeff": 0.0002,
+      "description": "Magnesium chloride"
+    },
+    "Mg++_SO4--": {
+      "B_ij": 0.3801,
+      "temperature_coeff": 0.0002,
+      "description": "Magnesium sulfate"
+    },
+    "Mg++_CO3--": {
+      "B_ij": 0.3801,
+      "temperature_coeff": 0.0002,
+      "description": "Magnesium carbonate"
+    },
+    "Mg++_PO4---": {
+      "B_ij": 0.4081,
+      "temperature_coeff": 0.0002,
+      "description": "Magnesium phosphate"
+    },
+    "Mg++_F-": {
+      "B_ij": 0.3801,
+      "temperature_coeff": 0.0002,
+      "description": "Magnesium fluoride"
+    },
+    "Fe++_Cl-": {
+      "B_ij": 0.3521,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(II) chloride"
+    },
+    "Fe++_SO4--": {
+      "B_ij": 0.3801,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(II) sulfate"
+    },
+    "Fe++_CO3--": {
+      "B_ij": 0.3801,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(II) carbonate"
+    },
+    "Fe++_PO4---": {
+      "B_ij": 0.4081,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(II) phosphate"
+    },
+    "Fe++_F-": {
+      "B_ij": 0.3801,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(II) fluoride"
+    },
+    "Fe+++_Cl-": {
+      "B_ij": 1.6180,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(III) chloride"
+    },
+    "Fe+++_SO4--": {
+      "B_ij": 1.6460,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(III) sulfate"
+    },
+    "Fe+++_CO3--": {
+      "B_ij": 1.6460,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(III) carbonate"
+    },
+    "Fe+++_PO4---": {
+      "B_ij": 1.6740,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(III) phosphate"
+    },
+    "Fe+++_F-": {
+      "B_ij": 1.6460,
+      "temperature_coeff": 0.0002,
+      "description": "Iron(III) fluoride"
+    },
+    "Al+++_Cl-": {
+      "B_ij": 1.6180,
+      "temperature_coeff": 0.0002,
+      "description": "Aluminum chloride"
+    },
+    "Al+++_SO4--": {
+      "B_ij": 1.6460,
+      "temperature_coeff": 0.0002,
+      "description": "Aluminum sulfate"
+    },
+    "Al+++_CO3--": {
+      "B_ij": 1.6460,
+      "temperature_coeff": 0.0002,
+      "description": "Aluminum carbonate"
+    },
+    "Al+++_PO4---": {
+      "B_ij": 1.6740,
+      "temperature_coeff": 0.0002,
+      "description": "Aluminum phosphate"
+    },
+    "Al+++_F-": {
+      "B_ij": 1.6460,
+      "temperature_coeff": 0.0002,
+      "description": "Aluminum fluoride"
+    },
+    "Ba++_Cl-": {
+      "B_ij": 0.2213,
+      "temperature_coeff": 0.0002,
+      "description": "Barium chloride"
+    },
+    "Ba++_SO4--": {
+      "B_ij": 0.2493,
+      "temperature_coeff": 0.0002,
+      "description": "Barium sulfate"
+    },
+    "Ba++_CO3--": {
+      "B_ij": 0.2493,
+      "temperature_coeff": 0.0002,
+      "description": "Barium carbonate"
+    },
+    "Ba++_PO4---": {
+      "B_ij": 0.2773,
+      "temperature_coeff": 0.0002,
+      "description": "Barium phosphate"
+    },
+    "Ba++_F-": {
+      "B_ij": 0.2493,
+      "temperature_coeff": 0.0002,
+      "description": "Barium fluoride"
+    },
+    "Sr++_Cl-": {
+      "B_ij": 0.2387,
+      "temperature_coeff": 0.0002,
+      "description": "Strontium chloride"
+    },
+    "Sr++_SO4--": {
+      "B_ij": 0.2667,
+      "temperature_coeff": 0.0002,
+      "description": "Strontium sulfate"
+    },
+    "Sr++_CO3--": {
+      "B_ij": 0.2667,
+      "temperature_coeff": 0.0002,
+      "description": "Strontium carbonate"
+    },
+    "Sr++_PO4---": {
+      "B_ij": 0.2947,
+      "temperature_coeff": 0.0002,
+      "description": "Strontium phosphate"
+    },
+    "Sr++_F-": {
+      "B_ij": 0.2667,
+      "temperature_coeff": 0.0002,
+      "description": "Strontium fluoride"
+    }
+  },
+  "model_info": {
+    "name": "Extended Bromley",
+    "description": "Extended Bromley activity coefficient model for mixed electrolyte solutions",
+    "reference": "Bromley, L.A. (1973), Thermodynamic properties of strong electrolytes in aqueous solutions",
+    "temperature_range": "0-100°C",
+    "ionic_strength_range": "0-6 mol/kg",
+    "formula": "log(γ_i) = -A|z_i|√I/(1+√I) + B_i*I + Σ(B_ij*I*m_j)",
+    "parameters": {
+      "A": "Debye-Hückel parameter",
+      "B_i": "Individual ion parameter",
+      "B_ij": "Ion pair parameter",
+      "temperature_coeff": "Temperature coefficient for B parameters"
+    }
+  }
+} 
