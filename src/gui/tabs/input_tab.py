@@ -160,31 +160,41 @@ class IonInputWidget(QWidget):
     def on_value_changed(self, changed_unit):
         """When one unit value changes, update all others."""
         try:
-            # Don't emit signals if we're blocking them (to prevent recursion)
+            # Prevent re-entrancy from programmatic updates
             if self.signalsBlocked():
                 return
-                
+
             value = self.get_value_for_unit(changed_unit)
-            if not value or value == '':
+            if value in (None, ''):
                 return
-            
+
+            try:
+                numeric_value = float(value)
+            except ValueError:
+                return
+
             # Convert to mol/L first
             mol_l_value = self.unit_converter.convert_concentration(
-                float(value), changed_unit, 'mol/L', self.ion_name
+                numeric_value, changed_unit, 'mol/L', self.ion_name
             )
-            
-            # Update all other fields
+
+            # Update all other fields WITHOUT emitting their textChanged signals
             for unit, input_field in self.get_all_inputs():
-                if unit != changed_unit:
+                if unit == changed_unit:
+                    continue
+                try:
                     converted_value = self.unit_converter.convert_concentration(
                         mol_l_value, 'mol/L', unit, self.ion_name
                     )
+                    input_field.blockSignals(True)
                     input_field.setText(f"{converted_value:.6g}")
-            
-            # Emit signal with new mol/L value
+                finally:
+                    input_field.blockSignals(False)
+
+            # Emit signal with new mol/L value (for parent widgets)
             self.value_changed.emit(self.ion_name, mol_l_value)
-            
-        except (ValueError, KeyError) as e:
+
+        except (ValueError, KeyError):
             # Silently handle conversion errors
             pass
     

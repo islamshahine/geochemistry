@@ -512,3 +512,157 @@ class EnhancedEngine(BaseEngine):
         # Also include activity coefficients for consistency with GUI expectations
         # Include conductivity result calculated from all_species_molality (after weak acid speciation, before complexation)
         return speciation, complexes, precip, hydroxide_species_report, density, weak_acid_speciation, activity_coeffs, conductivity_result 
+        return speciation, complexes, precip, hydroxide_species_report, density, weak_acid_speciation, activity_coeffs
+
+
+# ============================================================================
+# STANDALONE FUNCTIONS (from original enhanced engine)
+# ============================================================================
+
+def phreeqc_matched_speciation_solver(engine, all_species_totals, pH, temperature=25.0, 
+                                    activity_model='davies', **kwargs):
+    """
+    PHREEQC-matched speciation solver - Enhanced Engine implementation.
+    
+    This function maintains the exact same interface and behavior as the original
+    enhanced engine's solver function.
+    """
+    # Step 1: Speciate weak acids first (e.g., HCO3- → H2CO3, HCO3-, CO3--)
+    print(f"🔧 SOLVER DEBUG: Step 1 - Weak acid speciation")
+    speciated_totals = engine.speciate_weak_acids(all_species_totals, pH, temperature)
+    print(f"🔧 SOLVER DEBUG: After weak acid speciation: {list(speciated_totals.keys())}")
+    
+    # Convert input from molarity to molality
+    density = engine.calculate_density(speciated_totals, temperature)
+    all_species_molality = {}
+    for species, conc in speciated_totals.items():
+        all_species_molality[species] = engine.molarity_to_molality(conc, density)
+    
+    # Add pH-dependent species (H+ and OH-) for proper hydroxide complexation
+    H_conc = 10**(-pH)
+    pKw = engine.calculate_pKw(temperature)
+    OH_conc = 10**(-(pKw - pH))
+    
+    # Add H+ and OH- to the system for pH dependence
+    all_species_molality['H+'] = H_conc
+    all_species_molality['OH-'] = OH_conc
+    
+    # Use the mass-conserving solver approach
+    print(f"🔧 SOLVER DEBUG: Using mass-conserving iterative approach")
+    print(f"🔧 SOLVER DEBUG: Target totals = {all_species_totals}")
+    
+    # Initialize free concentrations as totals (but with small adjustment to allow complexation)
+    free_concs = {species: all_species_molality[species] * 0.95 for species in all_species_molality}
+    
+    # Iterative solution with mass conservation
+    max_iterations = 50
+    tolerance = 1e-12
+    
+    for iteration in range(max_iterations):
+        old_free_concs = free_concs.copy()
+        
+        # Calculate complex formation
+        I = engine.calculate_ionic_strength(free_concs)
+        activities = engine.calculate_all_activities(free_concs, I, model=activity_model, temperature=temperature)
+        complex_concs = engine.calculate_all_complexes(free_concs, activities, engine.complexes)
+        
+        # Debug: Check what complexes are being formed
+        if iteration < 2:
+            print(f"  DEBUG: Ionic strength = {I:.6f}")
+            print(f"  DEBUG: Complexes found: {list(complex_concs.keys())}")
+            for complex_name, conc in complex_concs.items():
+                # Handle both tuple and single value formats
+                if isinstance(conc, tuple):
+                    conc_value = conc[0] if len(conc) > 0 else 0.0
+                else:
+                    conc_value = conc
+                    
+                if conc_value is not None and conc_value > 1e-10:
+                    print(f"    {complex_name}: {conc_value:.6e}")
+        
+        # Calculate total consumption of each species
+        consumption = {species: 0.0 for species in all_species_molality}
+        for complex_info in engine.complexes:
+            if 'reactants' not in complex_info or 'product' not in complex_info:
+                continue
+                
+            product = complex_info['product']
+            reactants = complex_info['reactants']
+            
+            # Skip identity complexes and self-complexes
+            if product in reactants or (len(reactants) == 1 and product in list(reactants.keys())):
+                continue
+            
+            if product in complex_concs:
+                complex_conc = complex_concs[product]
+                # Ensure complex_conc is a valid number
+                if complex_conc is None or np.isnan(complex_conc) or np.isinf(complex_conc):
+                    complex_conc = 0.0
+                    
+                for reactant, stoichiometry in reactants.items():
+                    if reactant in consumption and stoichiometry > 0:
+                        consumption[reactant] += complex_conc * stoichiometry
+        
+        # Update free concentrations with mass conservation
+        converged = True
+        for species in all_species_molality:
+            total = all_species_molality[species]
+            consumed = consumption[species]
+            new_free = total - consumed
+            
+            # Ensure non-negative concentrations
+            new_free = max(0.0, new_free)
+            
+            # Check convergence
+            if abs(new_free - free_concs[species]) > tolerance:
+                converged = False
+            
+            free_concs[species] = new_free
+        
+        if iteration < 3:
+            print(f"  Iteration {iteration + 1}: Ca++ free = {free_concs.get('Ca++', 0):.6f}, Mg++ free = {free_concs.get('Mg++', 0):.6f}")
+        
+        if converged:
+            print(f"🔧 SOLVER DEBUG: Converged after {iteration + 1} iterations")
+            break
+    
+    # Convert results back to molarity for output
+    speciation = {}
+    for species, molality in free_concs.items():
+        speciation[species] = engine.molality_to_molarity(molality, density)
+    
+    # Calculate activity coefficients for output
+    I = engine.calculate_ionic_strength(speciation)
+    activity_coeffs = engine.calculate_all_activities(speciation, I, activity_model, temperature)
+    
+    # Calculate complexes for output
+    complexes = engine.calculate_all_complexes(speciation, activity_coeffs, engine.complexes, temperature)
+    
+    # Calculate hydroxide speciation for ALL positively charged metals with improved integration
+    hydroxide_species_report = {}
+    for species_name, total in all_species_totals.items():
+        # Check if this is a metal with positive charge using proper charge detection
+        charge = engine._get_species_charge(species_name)
+        if charge is not None and charge > 0 and hasattr(engine, 'calculate_metal_hydroxide_speciation'):
+            # Use the current free concentration for hydroxide speciation (not total)
+            current_free = speciation.get(species_name, total)
+            hydroxide_species = engine.calculate_metal_hydroxide_speciation(
+                species_name, current_free, pH, temperature
+            )
+            hydroxide_species_report[species_name] = hydroxide_species
+            
+            # IMPORTANT: Use the residual free concentration from hydroxide speciation
+            # The hydroxide speciation method returns the correct free concentration
+            if species_name in hydroxide_species:
+                # Replace the free concentration with the residual from hydroxide speciation
+                speciation[species_name] = hydroxide_species[species_name]
+    
+    # Calculate precipitation
+    precip = engine.calculate_precipitation(speciation, activity_coeffs, engine.solids, temperature)
+    
+    # Calculate weak acid speciation for output
+    weak_acid_speciation = engine.speciate_weak_acids(all_species_totals, pH, temperature)
+    
+    # Return in the same format as Working Engine (tuple) with density and weak_acid_speciation
+    # Also include activity coefficients for consistency with GUI expectations
+    return speciation, complexes, precip, hydroxide_species_report, density, weak_acid_speciation, activity_coeffs 

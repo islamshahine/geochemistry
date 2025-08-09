@@ -867,3 +867,4 @@ class WeakAcidPlottingTab(QWidget):
         self.engine = None
         self.clear_plot()
         self.status_label.setText("Ready to plot") 
+        self.status_label.setText("Results cleared") 

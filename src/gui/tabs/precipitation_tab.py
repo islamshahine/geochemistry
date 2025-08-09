@@ -451,14 +451,7 @@ class PrecipitationTab(QWidget):
     def clear_results(self):
         """Clear the precipitation table and summary."""
         self.precipitation_table.setRowCount(0)
-        self.summary_text.clear() 
-
-
- 
-            for mineral, si in sorted(undersaturated_minerals, key=lambda x: x[1])[:5]:
-                lines.append(f"  {mineral}: SI = {si:.3f}")
-            
-        self.summary_text.setPlainText("\n".join(lines))
+        self.summary_text.clear()
         
     def apply_current_filter(self, data_list):
         """Apply the current filter to the data."""
@@ -516,14 +509,7 @@ class PrecipitationTab(QWidget):
     def clear_results(self):
         """Clear the precipitation table and summary."""
         self.precipitation_table.setRowCount(0)
-        self.summary_text.clear() 
-
-
- 
-            for mineral, si in sorted(undersaturated_minerals, key=lambda x: x[1])[:5]:
-                lines.append(f"  {mineral}: SI = {si:.3f}")
-            
-        self.summary_text.setPlainText("\n".join(lines))
+        self.summary_text.clear()
         
     def apply_current_filter(self, data_list):
         """Apply the current filter to the data."""

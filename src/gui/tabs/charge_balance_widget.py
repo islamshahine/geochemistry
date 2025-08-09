@@ -732,3 +732,32 @@ class ChargeBalanceWidget(QWidget):
         normalized = ion_name.replace('total ', '').replace('Total ', '')
         normalized = normalized.replace('[', '').replace(']', '')
         return normalized 
+        # Calculate how much to add
+        if charge_balance < 0:  # Need more cations
+            if species in ['Na+', 'Ca++']:
+                # Add enough to balance (aim for 5% error)
+                target_balance = (total_cations + total_anions) * 0.05
+                needed_meq = abs(charge_balance) + target_balance
+                valence = unit_converter.valence.get(species, 1)
+                needed_mol_l = needed_meq / (valence * 1000)
+                new_mol_l = current_mol_l + needed_mol_l
+                
+        elif charge_balance > 0:  # Need more anions
+            if species in ['Cl-', 'HCO3-', 'SO4--']:
+                # Add enough to balance (aim for 5% error)
+                target_balance = (total_cations + total_anions) * 0.05
+                needed_meq = abs(charge_balance) + target_balance
+                valence = abs(unit_converter.valence.get(species, -1))
+                needed_mol_l = needed_meq / (valence * 1000)
+                new_mol_l = current_mol_l + needed_mol_l
+        else:
+            return
+        
+        # Update the ion widget
+        self.ion_widgets[species].set_mol_l_value(new_mol_l)
+        
+        # Emit signal for recalculation
+        self.charge_adjusted.emit(species, new_mol_l)
+        
+        # Recalculate charge balance
+        self.calculate_charge_balance() 

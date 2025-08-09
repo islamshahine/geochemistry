@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 Base Geochemical Engine - Common Methods for All Engines
 =======================================================
@@ -741,6 +742,31 @@ class BaseEngine(ABC):
         
         return concentrations
     
+    def _normalize_species_keys_for_conductivity(self, speciation_results: Dict[str, float]) -> Dict[str, float]:
+        """Normalize species names to match conductivity database keys.
+
+        The GUI and engines sometimes use base element names (e.g., 'Na', 'Cl')
+        while the conductivity database uses explicit charged forms (e.g., 'Na+',
+        'Cl-'). This method maps common aliases so conductivity is not zero.
+        """
+        alias_map = {
+            # Cations
+            'Na': 'Na+', 'K': 'K+', 'Ca': 'Ca++', 'Mg': 'Mg++', 'Sr': 'Sr++',
+            'NH4': 'NH4+', 'NH4+': 'NH4+',
+            'Fe': 'Fe++', 'Fe2+': 'Fe++', 'Fe3+': 'Fe+++',
+            'Al': 'Al+++', 'Mn': 'Mn++', 'Ni': 'Ni++', 'Co': 'Co++', 'Cd': 'Cd++',
+            'Zn': 'Zn++', 'Pb': 'Pb++', 'Cu': 'Cu++',
+            # Anions
+            'Cl': 'Cl-', 'Br': 'Br-', 'F': 'F-', 'NO3': 'NO3-', 'NO2': 'NO2-',
+            'HCO3': 'HCO3-', 'CO3': 'CO3--', 'SO4': 'SO4--', 'SO3': 'SO3--',
+            'PO4': 'PO4---', 'CN': 'CN-', 'ClO': 'ClO-', 'HS': 'HS-',
+        }
+        normalized: Dict[str, float] = {}
+        for name, value in speciation_results.items():
+            mapped = alias_map.get(name, name)
+            normalized[mapped] = normalized.get(mapped, 0.0) + value
+        return normalized
+
     def calculate_conductivity(self, speciation_results: Dict[str, float], 
                              temperature: float = 25.0,
                              model: str = 'phreeqc',
@@ -762,12 +788,15 @@ class BaseEngine(ABC):
         from conductivity_calculator import EnhancedConductivityCalculator
         
         calculator = EnhancedConductivityCalculator()
-        return calculator.calculate_conductivity(
-            speciation_results, temperature, model, 
+        # Normalize keys so database lookups succeed
+        normalized = self._normalize_species_keys_for_conductivity(speciation_results)
+        result = calculator.calculate_conductivity(
+            normalized, temperature, model, 
             include_activity_correction=True, 
             activity_coefficients=activity_coefficients,
             pH=pH
         )
+        return result
     
     def get_conductivity_summary(self, speciation_results: Dict[str, float], 
                                 temperature: float = 25.0,
@@ -782,8 +811,9 @@ class BaseEngine(ABC):
         from conductivity_calculator import EnhancedConductivityCalculator
         
         calculator = EnhancedConductivityCalculator()
+        normalized = self._normalize_species_keys_for_conductivity(speciation_results)
         return calculator.get_conductivity_summary(
-            speciation_results, temperature, activity_coefficients, pH
+            normalized, temperature, activity_coefficients, pH
         )
     
     # ============================================================================
@@ -798,274 +828,7 @@ class BaseEngine(ABC):
     @abstractmethod
     def calculate_precipitation(self, free_ions, activity_coeffs, solids, temperature_c=25.0):
         """Calculate precipitation - engine-specific implementation."""
-        pass 
-        Returns:
-            Dict containing the distribution of the metal among its hydroxide species
-        """
-        pH = float(pH)
-        temperature_c = float(temperature_c)
-
-        hydroxide_complexes = []
-        seen = set()
-        
-        # Calculate OH- concentration using temperature-dependent pKw
-        OH_minus = self.calculate_oh_conc(pH, temperature_c)
-
-        # Search through complexes for hydroxide reactions (H2O-based reactions)
-        # This method is specifically designed for transition metals that have H2O-based reactions
-        for cplx in self.complexes:
-            if 'product' not in cplx or 'reactants' not in cplx or 'logK' not in cplx:
-                continue
-            reactants = cplx['reactants']
-            key = (cplx['product'], tuple(sorted(reactants.items())))
-            if key in seen:
-                continue
-            seen.add(key)
-            
-            # Check for hydroxide complexes (metal + H2O reactions)
-            # Only process if this metal has H2O-based reactions in the database
-            if metal_ion in reactants and 'H2O' in reactants and len(reactants) == 2:
-                n_h2o = reactants['H2O']
-                logK_h2o = cplx['logK']
-                
-                # Convert H2O-based logK to OH--based logK for transition metals
-                # Reaction: M + n*H2O = M(OH)n + n*H+
-                # This is equivalent to: M + n*OH- = M(OH)n
-                # The conversion is: logK_OH = logK_H2O + n*pKw
-                pKw = self.calculate_pKw(temperature_c)
-                logK_oh = logK_h2o + n_h2o * pKw
-                
-                hydroxide_complexes.append((n_h2o, cplx['product'], logK_oh))
-
-        # If no hydroxide complexes found, return just the free metal ion
-        if not hydroxide_complexes:
-            return {metal_ion: total_metal}
-        
-        # Sort by number of OH-
-        hydroxide_complexes.sort(key=lambda x: x[0])
-        
-        # Build logK list and species names
-        logK_list = [0.0]  # Free metal ion logK = 0
-        species_names = [metal_ion]
-        for n_oh, prod, logK in hydroxide_complexes:
-            logK_list.append(logK)
-            species_names.append(prod)
-        
-        # Calculate alpha terms using OH- concentration
-        import numpy as np
-        alpha_terms = [1.0]  # Free metal ion term
-        for i, logK in enumerate(logK_list[1:]):
-            n_oh = i + 1
-            # log_alpha = logK + n_oh * log10([OH-])
-            log_alpha = logK + n_oh * np.log10(OH_minus)
-            alpha_terms.append(10 ** log_alpha)
-        
-        # Calculate distribution fractions
-        Domen = sum(alpha_terms)
-        alpha_fractions = [term / Domen for term in alpha_terms]
-        
-        # Calculate concentrations
-        concentrations = {}
-        for name, alpha in zip(species_names, alpha_fractions):
-            concentrations[name] = alpha * total_metal
-        
-        # Limit to maximum 4 hydroxide complexes for stability
-        if len(hydroxide_complexes) > 4:
-            # Keep only the first 4 most important complexes
-            hydroxide_complexes = sorted(hydroxide_complexes, key=lambda x: x[0])[:4]
-        
-        return concentrations
-    
-    def calculate_conductivity(self, speciation_results: Dict[str, float], 
-                             temperature: float = 25.0,
-                             model: str = 'phreeqc',
-                             activity_coefficients: Optional[Dict[str, float]] = None,
-                             pH: float = 7.0) -> Dict[str, any]:
-        """
-        Calculate solution conductivity from speciation results.
-        
-        Args:
-            speciation_results: Dictionary of species concentrations (mol/L)
-            temperature: Temperature in °C
-            model: Conductivity model ('phreeqc', 'minteq', 'kohlrausch', 'limiting', 'extended')
-            activity_coefficients: Dictionary of activity coefficients
-            pH: Solution pH for weak acid/base corrections
-            
-        Returns:
-            Dictionary containing conductivity results
-        """
-        from conductivity_calculator import EnhancedConductivityCalculator
-        
-        calculator = EnhancedConductivityCalculator()
-        return calculator.calculate_conductivity(
-            speciation_results, temperature, model, 
-            include_activity_correction=True, 
-            activity_coefficients=activity_coefficients,
-            pH=pH
-        )
-    
-    def get_conductivity_summary(self, speciation_results: Dict[str, float], 
-                                temperature: float = 25.0,
-                                activity_coefficients: Optional[Dict[str, float]] = None,
-                                pH: float = 7.0) -> Dict[str, any]:
-        """
-        Get a comprehensive conductivity summary with multiple models.
-        
-        Returns:
-            Dictionary with conductivity results from different models
-        """
-        from conductivity_calculator import EnhancedConductivityCalculator
-        
-        calculator = EnhancedConductivityCalculator()
-        return calculator.get_conductivity_summary(
-            speciation_results, temperature, activity_coefficients, pH
-        )
-    
-    # ============================================================================
-    # ABSTRACT METHODS (Engine-specific implementations)
-    # ============================================================================
-    
-    @abstractmethod
-    def calculate_all_complexes(self, free_ions, activity_coeffs, complexes, temperature_c=25.0):
-        """Calculate all complexes - engine-specific implementation."""
         pass
     
-    @abstractmethod
-    def calculate_precipitation(self, free_ions, activity_coeffs, solids, temperature_c=25.0):
-        """Calculate precipitation - engine-specific implementation."""
-        pass 
-        Returns:
-            Dict containing the distribution of the metal among its hydroxide species
-        """
-        pH = float(pH)
-        temperature_c = float(temperature_c)
-
-        hydroxide_complexes = []
-        seen = set()
-        
-        # Calculate OH- concentration using temperature-dependent pKw
-        OH_minus = self.calculate_oh_conc(pH, temperature_c)
-
-        # Search through complexes for hydroxide reactions (H2O-based reactions)
-        # This method is specifically designed for transition metals that have H2O-based reactions
-        for cplx in self.complexes:
-            if 'product' not in cplx or 'reactants' not in cplx or 'logK' not in cplx:
-                continue
-            reactants = cplx['reactants']
-            key = (cplx['product'], tuple(sorted(reactants.items())))
-            if key in seen:
-                continue
-            seen.add(key)
-            
-            # Check for hydroxide complexes (metal + H2O reactions)
-            # Only process if this metal has H2O-based reactions in the database
-            if metal_ion in reactants and 'H2O' in reactants and len(reactants) == 2:
-                n_h2o = reactants['H2O']
-                logK_h2o = cplx['logK']
-                
-                # Convert H2O-based logK to OH--based logK for transition metals
-                # Reaction: M + n*H2O = M(OH)n + n*H+
-                # This is equivalent to: M + n*OH- = M(OH)n
-                # The conversion is: logK_OH = logK_H2O + n*pKw
-                pKw = self.calculate_pKw(temperature_c)
-                logK_oh = logK_h2o + n_h2o * pKw
-                
-                hydroxide_complexes.append((n_h2o, cplx['product'], logK_oh))
-
-        # If no hydroxide complexes found, return just the free metal ion
-        if not hydroxide_complexes:
-            return {metal_ion: total_metal}
-        
-        # Sort by number of OH-
-        hydroxide_complexes.sort(key=lambda x: x[0])
-        
-        # Build logK list and species names
-        logK_list = [0.0]  # Free metal ion logK = 0
-        species_names = [metal_ion]
-        for n_oh, prod, logK in hydroxide_complexes:
-            logK_list.append(logK)
-            species_names.append(prod)
-        
-        # Calculate alpha terms using OH- concentration
-        import numpy as np
-        alpha_terms = [1.0]  # Free metal ion term
-        for i, logK in enumerate(logK_list[1:]):
-            n_oh = i + 1
-            # log_alpha = logK + n_oh * log10([OH-])
-            log_alpha = logK + n_oh * np.log10(OH_minus)
-            alpha_terms.append(10 ** log_alpha)
-        
-        # Calculate distribution fractions
-        Domen = sum(alpha_terms)
-        alpha_fractions = [term / Domen for term in alpha_terms]
-        
-        # Calculate concentrations
-        concentrations = {}
-        for name, alpha in zip(species_names, alpha_fractions):
-            concentrations[name] = alpha * total_metal
-        
-        # Limit to maximum 4 hydroxide complexes for stability
-        if len(hydroxide_complexes) > 4:
-            # Keep only the first 4 most important complexes
-            hydroxide_complexes = sorted(hydroxide_complexes, key=lambda x: x[0])[:4]
-        
-        return concentrations
-    
-    def calculate_conductivity(self, speciation_results: Dict[str, float], 
-                             temperature: float = 25.0,
-                             model: str = 'phreeqc',
-                             activity_coefficients: Optional[Dict[str, float]] = None,
-                             pH: float = 7.0) -> Dict[str, any]:
-        """
-        Calculate solution conductivity from speciation results.
-        
-        Args:
-            speciation_results: Dictionary of species concentrations (mol/L)
-            temperature: Temperature in °C
-            model: Conductivity model ('phreeqc', 'minteq', 'kohlrausch', 'limiting', 'extended')
-            activity_coefficients: Dictionary of activity coefficients
-            pH: Solution pH for weak acid/base corrections
-            
-        Returns:
-            Dictionary containing conductivity results
-        """
-        from conductivity_calculator import EnhancedConductivityCalculator
-        
-        calculator = EnhancedConductivityCalculator()
-        return calculator.calculate_conductivity(
-            speciation_results, temperature, model, 
-            include_activity_correction=True, 
-            activity_coefficients=activity_coefficients,
-            pH=pH
-        )
-    
-    def get_conductivity_summary(self, speciation_results: Dict[str, float], 
-                                temperature: float = 25.0,
-                                activity_coefficients: Optional[Dict[str, float]] = None,
-                                pH: float = 7.0) -> Dict[str, any]:
-        """
-        Get a comprehensive conductivity summary with multiple models.
-        
-        Returns:
-            Dictionary with conductivity results from different models
-        """
-        from conductivity_calculator import EnhancedConductivityCalculator
-        
-        calculator = EnhancedConductivityCalculator()
-        return calculator.get_conductivity_summary(
-            speciation_results, temperature, activity_coefficients, pH
-        )
-    
-    # ============================================================================
-    # ABSTRACT METHODS (Engine-specific implementations)
-    # ============================================================================
-    
-    @abstractmethod
-    def calculate_all_complexes(self, free_ions, activity_coeffs, complexes, temperature_c=25.0):
-        """Calculate all complexes - engine-specific implementation."""
-        pass
-    
-    @abstractmethod
-    def calculate_precipitation(self, free_ions, activity_coeffs, solids, temperature_c=25.0):
-        """Calculate precipitation - engine-specific implementation."""
-        pass 
+    # Note: Removed duplicate method definitions of calculate_conductivity and
+    # get_conductivity_summary that shadowed the normalized implementation above.

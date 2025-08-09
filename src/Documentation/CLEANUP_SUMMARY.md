@@ -284,3 +284,4 @@ The project is now in a clean, well-organized state with:
 - Organized archive of old files
 
 The Enhanced Geochemical Engine is ready for use and further development! 
+ 

@@ -482,3 +482,4 @@ def speciate_weak_acids(self, totals: Dict[str, float], ph: float, temperature: 
 - **GUI Testing**: User interface validation
 - **End-to-End Testing**: Complete workflow testing
 - **Performance Testing**: Speed and memory validation 
+ 

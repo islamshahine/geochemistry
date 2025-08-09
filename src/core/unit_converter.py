@@ -94,7 +94,8 @@ class UnitConverter:
             mw = self.molecular_weights.get(species)
             if mw is None:
                 raise ValueError(f"Molecular weight not found for species: {species}")
-            return value / mw
+            # mg/L → mol/L = (mg/L) / (MW g/mol × 1000 mg/g)
+            return value / (mw * 1000.0)
         elif unit == 'meq/L':
             if species is None:
                 raise ValueError("Species name required for meq/L conversion")
@@ -103,7 +104,13 @@ class UnitConverter:
                 raise ValueError(f"Valence not found for species: {species}")
             return value / (valence * 1000)  # meq/L to mol/L: divide by (valence * 1000)
         elif unit == 'ppm':
-            return value / 1000  # Assuming ppm as mg/L
+            # Treat ppm as mg/L numerically; require species to convert to mol/L
+            if species is None:
+                raise ValueError("Species name required for ppm conversion (treated as mg/L)")
+            mw = self.molecular_weights.get(species)
+            if mw is None:
+                raise ValueError(f"Molecular weight not found for species: {species}")
+            return value / (mw * 1000.0)
         elif unit == 'ppm_CaCO3' or unit == 'ppm CaCO3':
             # Correct formula: ppm CaCO3 = mg/L × (MW CaCO3 × Valency Ion) / (MW Ion × 2)
             # So: mg/L = ppm CaCO3 × (MW Ion × 2) / (MW CaCO3 × Valency Ion)
@@ -117,7 +124,8 @@ class UnitConverter:
             # MW CaCO3 = 100, factor of 2 for divalent CaCO3
             # Reverse the formula: mg/L = ppm CaCO3 × (MW Ion × 2) / (MW CaCO3 × Valency Ion)
             mg_l = value * (mw * 2) / (100 * abs(valence))
-            return mg_l / mw  # Convert mg/L to mol/L
+            # mg/L → mol/L = mg/L / (MW × 1000)
+            return mg_l / (mw * 1000.0)
         else:
             raise ValueError(f"Unsupported unit: {unit}")
     
@@ -133,7 +141,8 @@ class UnitConverter:
             mw = self.molecular_weights.get(species)
             if mw is None:
                 raise ValueError(f"Molecular weight not found for species: {species}")
-            return mol_per_l * mw
+            # mol/L → mg/L = mol/L × MW g/mol × 1000 mg/g
+            return mol_per_l * mw * 1000.0
         elif unit == 'meq/L':
             if species is None:
                 raise ValueError("Species name required for meq/L conversion")
@@ -142,7 +151,13 @@ class UnitConverter:
                 raise ValueError(f"Valence not found for species: {species}")
             return mol_per_l * valence * 1000  # mol/L to meq/L: multiply by (valence * 1000)
         elif unit == 'ppm':
-            return mol_per_l * 1000  # Assuming ppm as mg/L
+            # Treat ppm as mg/L numerically
+            if species is None:
+                raise ValueError("Species name required for ppm conversion (treated as mg/L)")
+            mw = self.molecular_weights.get(species)
+            if mw is None:
+                raise ValueError(f"Molecular weight not found for species: {species}")
+            return mol_per_l * mw * 1000.0
         elif unit == 'ppm_CaCO3' or unit == 'ppm CaCO3':
             # Correct formula: ppm CaCO3 = mg/L × (MW CaCO3 × Valency Ion) / (MW Ion × 2)
             # So: ppm CaCO3 = mol/L × (MW CaCO3 × Valency Ion) / 2
@@ -152,7 +167,8 @@ class UnitConverter:
             if valence is None:
                 raise ValueError(f"Valence not found for species: {species}")
             # MW CaCO3 = 100, factor of 2 for divalent CaCO3
-            return mol_per_l * (100 * abs(valence)) / 2
+            # ppm CaCO3 = mol/L × (MW_ion × 1000) × (100 × valence) / 2 / MW_ion = mol/L × 1000 × 50 × valence
+            return mol_per_l * (100 * abs(valence) / 2.0) * 1000.0
         else:
             raise ValueError(f"Unsupported unit: {unit}")
     
@@ -427,45 +443,4 @@ def calculate_ionic_strength(concentrations: Dict[str, float], units: str = 'mol
     Returns:
         Ionic strength in mol/L
     """
-    return get_unit_converter().calculate_ionic_strength(concentrations, units) 
- 
-        anions: Anion concentrations in meq/L
-        
-    Returns:
-        Tuple of (charge_balance, error_percentage)
-    """
-    return get_unit_converter().calculate_charge_balance(cations, anions)
-
-def calculate_ionic_strength(concentrations: Dict[str, float], units: str = 'mol/L') -> float:
-    """
-    Convenience function to calculate ionic strength.
-    
-    Args:
-        concentrations: Species concentrations
-        units: Units of concentration
-        
-    Returns:
-        Ionic strength in mol/L
-    """
-    return get_unit_converter().calculate_ionic_strength(concentrations, units) 
- 
-        anions: Anion concentrations in meq/L
-        
-    Returns:
-        Tuple of (charge_balance, error_percentage)
-    """
-    return get_unit_converter().calculate_charge_balance(cations, anions)
-
-def calculate_ionic_strength(concentrations: Dict[str, float], units: str = 'mol/L') -> float:
-    """
-    Convenience function to calculate ionic strength.
-    
-    Args:
-        concentrations: Species concentrations
-        units: Units of concentration
-        
-    Returns:
-        Ionic strength in mol/L
-    """
-    return get_unit_converter().calculate_ionic_strength(concentrations, units) 
- 
+    return get_unit_converter().calculate_ionic_strength(concentrations, units)

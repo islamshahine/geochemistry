@@ -344,3 +344,4 @@ class FreeIonsTab(QWidget):
         """Clear the free ions tab."""
         self.table.setRowCount(0)
         self.status_label.setText("No data available") 
+ 

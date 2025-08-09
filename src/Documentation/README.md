@@ -80,3 +80,4 @@ python run_gui.py
 - `gui/`: GUI components
 - `databases/`: Chemical databases (JSON)
 - `Documentation/`: Project documentation 
+ 

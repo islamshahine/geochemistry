@@ -442,32 +442,142 @@ class SummaryTab(QWidget):
         
     def clear_results(self):
         """Clear the summary display."""
-        self.summary_text.clear() 
-            if free_ions:
-                lines.append("Free Ions (mol/L):")
-                # Sort by concentration
-                sorted_free = sorted(free_ions.items(), key=lambda x: x[1], reverse=True)
-                for species, conc in sorted_free[:10]:  # Show top 10
-                    if conc > 0:
-                        lines.append(f"  {species:<12} {conc:.6f}")
-                lines.append("")
+        self.summary_text.clear()
+        
+    def format_key_results_summary(self, results):
+        """Format key results summary section."""
+        lines = []
+        lines.append("KEY RESULTS SUMMARY")
+        lines.append("-" * 40)
+        
+        # Basic results
+        if 'speciation' in results:
+            speciation = results['speciation']
+            total_species = len([s for s in speciation.values() if s > 0])
+            lines.append(f"Total Species:           {total_species}")
+        
+        if 'complexes' in results:
+            complexes = results['complexes']
+            total_complexes = len([c for c in complexes.values() if c > 0])
+            lines.append(f"Total Complexes:         {total_complexes}")
+        
+        if 'precipitation' in results:
+            precip = results['precipitation']
+            saturated_minerals = len([p for p in precip.values() if p.get('saturated', False)])
+            lines.append(f"Saturated Minerals:      {saturated_minerals}")
+        
+        # Physical properties section
+        lines.append("")
+        lines.append("PHYSICAL PROPERTIES")
+        lines.append("-" * 40)
+        
+        # Get conductivity result for physical properties
+        if 'conductivity_result' in results:
+            cond_result = results['conductivity_result']
+            if isinstance(cond_result, dict) and 'summary' in cond_result:
+                summary = cond_result['summary']
+                
+                # Temperature
+                temperature = summary.get('temperature', 25.0)
+                lines.append(f"Temperature:             {temperature:.1f}°C")
+                
+                # Viscosity
+                viscosity = summary.get('water_viscosity_cp', 0.890)
+                lines.append(f"Viscosity:               {viscosity:.3f} cP")
+                
+                # Density
+                density = summary.get('water_density_g_ml', 0.9970)
+                lines.append(f"Density:                 {density:.4f} g/mL")
+                
+                # Dielectric constant
+                dielectric = summary.get('dielectric_constant', 78.4)
+                lines.append(f"Dielectric Constant (ε): {dielectric:.1f}")
+                
+                # TDS
+                tds = summary.get('tds', 0.0)
+                lines.append(f"TDS:                     {tds:.1f} mg/L")
+                
+                # Conductivity
+                conductivity = summary.get('total_conductivity', 0.0)
+                lines.append(f"Conductivity:            {conductivity:.1f} μS/cm")
+            else:
+                # Fallback if no summary data
+                lines.append("Temperature:             --°C")
+                lines.append("Viscosity:               -- cP")
+                lines.append("Density:                 -- g/mL")
+                lines.append("Dielectric Constant (ε): --")
+                lines.append("TDS:                     -- mg/L")
+                lines.append("Conductivity:            -- μS/cm")
+        else:
+            # No conductivity data
+            lines.append("Temperature:             --°C")
+            lines.append("Viscosity:               -- cP")
+            lines.append("Density:                 -- g/mL")
+            lines.append("Dielectric Constant (ε): --")
+            lines.append("TDS:                     -- mg/L")
+            lines.append("Conductivity:            -- μS/cm")
+        
+        # Ionic strength and activity
+        lines.append("")
+        lines.append("SOLUTION PROPERTIES")
+        lines.append("-" * 40)
+        
+        if 'ionic_strength' in results:
+            ionic_strength = results['ionic_strength']
+            lines.append(f"Ionic Strength:           {ionic_strength:.3f} M")
+        
+        if 'activity_coefficients' in results:
+            activity_coeffs = results['activity_coefficients']
+            if activity_coeffs:
+                avg_activity = sum(activity_coeffs.values()) / len(activity_coeffs)
+                lines.append(f"Average Activity Coeff:   {avg_activity:.3f}")
+        
+        return lines
+        
+    def format_performance(self, results):
+        """Format performance metrics."""
+        lines = []
+        
+        performance = results.get('performance', {})
+        
+        if performance:
+            calculation_time = performance.get('calculation_time', 0)
+            memory_usage = performance.get('memory_usage', 'N/A')
+            convergence = performance.get('convergence', 'N/A')
             
-            if complexes:
-                lines.append("Complexes (mol/L):")
-                # Sort by concentration
-                sorted_complexes = sorted(complexes.items(), key=lambda x: x[1], reverse=True)
-                for complex_name, conc in sorted_complexes[:10]:  # Show top 10
-                    if conc > 0:
-                        lines.append(f"  {complex_name:<20} {conc:.6f}")
+            lines.append(f"Calculation Time:        {calculation_time:.3f} seconds")
+            lines.append(f"Memory Usage:            {memory_usage}")
+            lines.append(f"Convergence:             {convergence}")
+            lines.append("")
+        else:
+            # Try to extract from other sources
+            calculation_time = results.get('calculation_time', 0)
+            if calculation_time:
+                lines.append(f"Calculation Time:        {calculation_time:.3f} seconds")
                 lines.append("")
-            
-            if precip_results:
-                lines.append("Precipitation Status:")
-                saturated_count = sum(1 for v in precip_results.values() 
-                                   if isinstance(v, dict) and 'saturated' in v.get('status', '').lower())
-                lines.append(f"  Saturated Minerals: {saturated_count}")
+            else:
+                lines.append("Performance data not available")
+                lines.append("")
+        
+        # Engine-specific information
+        engine_info = results.get('engine_info', {})
+        if engine_info:
+            lines.append("Engine Information:")
+            lines.append(f"  Engine Type:           {engine_info.get('type', 'N/A')}")
+            lines.append(f"  Solver Used:           {engine_info.get('solver', 'N/A')}")
+            lines.append(f"  Iterations:            {engine_info.get('iterations', 'N/A')}")
+        else:
+            # Try to extract engine info from other sources
+            engine_type = results.get('engine', 'N/A')
+            if engine_type != 'N/A':
+                lines.append("Engine Information:")
+                lines.append(f"  Engine Type:           {engine_type}")
         
         return "\n".join(lines)
+        
+    def clear_results(self):
+        """Clear the summary display."""
+        self.summary_text.clear()
         
     def format_key_results_summary(self, results):
         """Format key results summary section."""
@@ -603,163 +713,28 @@ class SummaryTab(QWidget):
     def clear_results(self):
         """Clear the summary display."""
         self.summary_text.clear() 
-            if free_ions:
-                lines.append("Free Ions (mol/L):")
-                # Sort by concentration
-                sorted_free = sorted(free_ions.items(), key=lambda x: x[1], reverse=True)
-                for species, conc in sorted_free[:10]:  # Show top 10
-                    if conc > 0:
-                        lines.append(f"  {species:<12} {conc:.6f}")
-                lines.append("")
-            
-            if complexes:
-                lines.append("Complexes (mol/L):")
-                # Sort by concentration
-                sorted_complexes = sorted(complexes.items(), key=lambda x: x[1], reverse=True)
-                for complex_name, conc in sorted_complexes[:10]:  # Show top 10
-                    if conc > 0:
-                        lines.append(f"  {complex_name:<20} {conc:.6f}")
-                lines.append("")
-            
-            if precip_results:
-                lines.append("Precipitation Status:")
-                saturated_count = sum(1 for v in precip_results.values() 
-                                   if isinstance(v, dict) and 'saturated' in v.get('status', '').lower())
-                lines.append(f"  Saturated Minerals: {saturated_count}")
-        
-        return "\n".join(lines)
-        
-    def format_key_results_summary(self, results):
-        """Format key results summary section."""
-        lines = []
-        lines.append("KEY RESULTS SUMMARY")
-        lines.append("-" * 40)
-        
-        # Basic results
-        if 'speciation' in results:
-            speciation = results['speciation']
-            total_species = len([s for s in speciation.values() if s > 0])
-            lines.append(f"Total Species:           {total_species}")
-        
-        if 'complexes' in results:
-            complexes = results['complexes']
-            total_complexes = len([c for c in complexes.values() if c > 0])
-            lines.append(f"Total Complexes:         {total_complexes}")
-        
-        if 'precipitation' in results:
-            precip = results['precipitation']
-            saturated_minerals = len([p for p in precip.values() if p.get('saturated', False)])
-            lines.append(f"Saturated Minerals:      {saturated_minerals}")
-        
-        # Physical properties section
-        lines.append("")
-        lines.append("PHYSICAL PROPERTIES")
-        lines.append("-" * 40)
-        
-        # Get conductivity result for physical properties
-        if 'conductivity_result' in results:
-            cond_result = results['conductivity_result']
-            if isinstance(cond_result, dict) and 'summary' in cond_result:
-                summary = cond_result['summary']
-                
-                # Temperature
-                temperature = summary.get('temperature', 25.0)
-                lines.append(f"Temperature:             {temperature:.1f}°C")
-                
-                # Viscosity
-                viscosity = summary.get('water_viscosity_cp', 0.890)
-                lines.append(f"Viscosity:               {viscosity:.3f} cP")
-                
-                # Density
-                density = summary.get('water_density_g_ml', 0.9970)
-                lines.append(f"Density:                 {density:.4f} g/mL")
-                
-                # Dielectric constant
-                dielectric = summary.get('dielectric_constant', 78.4)
-                lines.append(f"Dielectric Constant (ε): {dielectric:.1f}")
-                
-                # TDS
-                tds = summary.get('tds', 0.0)
-                lines.append(f"TDS:                     {tds:.1f} mg/L")
-                
-                # Conductivity
-                conductivity = summary.get('total_conductivity', 0.0)
-                lines.append(f"Conductivity:            {conductivity:.1f} μS/cm")
-            else:
-                # Fallback if no summary data
-                lines.append("Temperature:             --°C")
-                lines.append("Viscosity:               -- cP")
-                lines.append("Density:                 -- g/mL")
-                lines.append("Dielectric Constant (ε): --")
-                lines.append("TDS:                     -- mg/L")
-                lines.append("Conductivity:            -- μS/cm")
-        else:
-            # No conductivity data
-            lines.append("Temperature:             --°C")
-            lines.append("Viscosity:               -- cP")
-            lines.append("Density:                 -- g/mL")
-            lines.append("Dielectric Constant (ε): --")
-            lines.append("TDS:                     -- mg/L")
-            lines.append("Conductivity:            -- μS/cm")
-        
-        # Ionic strength and activity
-        lines.append("")
-        lines.append("SOLUTION PROPERTIES")
-        lines.append("-" * 40)
-        
-        if 'ionic_strength' in results:
-            ionic_strength = results['ionic_strength']
-            lines.append(f"Ionic Strength:           {ionic_strength:.3f} M")
-        
-        if 'activity_coefficients' in results:
-            activity_coeffs = results['activity_coefficients']
-            if activity_coeffs:
-                avg_activity = sum(activity_coeffs.values()) / len(activity_coeffs)
-                lines.append(f"Average Activity Coeff:   {avg_activity:.3f}")
-        
-        return lines
-        
-    def format_performance(self, results):
-        """Format performance metrics."""
-        lines = []
-        
-        performance = results.get('performance', {})
-        
-        if performance:
-            calculation_time = performance.get('calculation_time', 0)
-            memory_usage = performance.get('memory_usage', 'N/A')
-            convergence = performance.get('convergence', 'N/A')
-            
-            lines.append(f"Calculation Time:        {calculation_time:.3f} seconds")
-            lines.append(f"Memory Usage:            {memory_usage}")
-            lines.append(f"Convergence:             {convergence}")
-            lines.append("")
-        else:
-            # Try to extract from other sources
-            calculation_time = results.get('calculation_time', 0)
-            if calculation_time:
-                lines.append(f"Calculation Time:        {calculation_time:.3f} seconds")
-                lines.append("")
-            else:
-                lines.append("Performance data not available")
-                lines.append("")
-        
-        # Engine-specific information
-        engine_info = results.get('engine_info', {})
-        if engine_info:
-            lines.append("Engine Information:")
-            lines.append(f"  Engine Type:           {engine_info.get('type', 'N/A')}")
-            lines.append(f"  Solver Used:           {engine_info.get('solver', 'N/A')}")
-            lines.append(f"  Iterations:            {engine_info.get('iterations', 'N/A')}")
-        else:
-            # Try to extract engine info from other sources
-            engine_type = results.get('engine', 'N/A')
-            if engine_type != 'N/A':
-                lines.append("Engine Information:")
-                lines.append(f"  Engine Type:           {engine_type}")
+        # Species counts
+        if 'free_ions' in results:
+            lines.append(f"Free Ions: {len(results['free_ions'])}")
+        if 'complex_concentrations' in results:
+            lines.append(f"Complexes: {len(results['complex_concentrations'])}")
+        if 'precipitation_results' in results:
+            precip_count = 0
+            for v in results['precipitation_results'].values():
+                if isinstance(v, (int, float)) and v > 0:
+                    precip_count += 1
+                elif isinstance(v, dict):
+                    # If it's a dict, check for amount or concentration
+                    amount = v.get('amount', 0.0)
+                    if isinstance(amount, (int, float)) and amount > 0:
+                        precip_count += 1
+            lines.append(f"Precipitating Minerals: {precip_count}")
         
         return "\n".join(lines)
         
     def clear_results(self):
-        """Clear the summary display."""
-        self.summary_text.clear() 
+        """Clear all result displays."""
+        self.basic_info_text.clear()
+        self.ionic_strength_text.clear()
+        self.mass_balance_text.clear()
+        self.performance_text.clear() 
